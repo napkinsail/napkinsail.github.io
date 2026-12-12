@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Zielony Listek B — Pomoc / Support</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #e2e8f0;
+      --accent: #15803d;
+      --accent-soft: #dcfce7;
+      --accent-dark: #14532d;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    .wrap { max-width: 760px; margin: 0 auto; padding: 32px 20px 64px; }
+    .topbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 24px;
+      gap: 12px;
+    }
+    .back { color: var(--accent); text-decoration: none; font-weight: 600; font-size: 14px; }
+    .lang-btns { display: flex; gap: 6px; }
+    .lang-btn {
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      border-radius: 8px;
+      padding: 6px 12px;
+      font-weight: 700;
+      font-size: 13px;
+      cursor: pointer;
+    }
+    .lang-btn.active { background: var(--accent); border-color: var(--accent); color: #fff; }
+    .hero {
+      background: var(--accent);
+      color: #fff;
+      border-radius: 18px;
+      padding: 24px;
+      margin-bottom: 20px;
+    }
+    .hero h1 { margin: 0 0 6px; font-size: 26px; }
+    .hero p { margin: 0; color: var(--accent-soft); font-size: 15px; }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 20px;
+      margin-bottom: 14px;
+    }
+    .card h2 { margin: 0 0 10px; font-size: 18px; }
+    .card h3 { margin: 14px 0 4px; font-size: 15px; }
+    .card p { margin: 0 0 10px; color: var(--muted); font-size: 14px; }
+    .notice {
+      background: var(--accent-soft);
+      color: var(--accent-dark);
+      border-radius: 12px;
+      padding: 14px;
+      font-size: 14px;
+      font-weight: 600;
+      margin-bottom: 12px;
+    }
+    a { color: var(--accent); }
+    [data-lang="en"] { display: none; }
+    body.lang-en [data-lang="pl"] { display: none; }
+    body.lang-en [data-lang="en"] { display: block; }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <div class="topbar">
+      <a class="back" href="../">&larr; All Apps</a>
+      <div class="lang-btns">
+        <button class="lang-btn active" id="btn-pl" onclick="setLang('pl')">PL</button>
+        <button class="lang-btn" id="btn-en" onclick="setLang('en')">EN</button>
+      </div>
+    </div>
+
+    <div class="hero">
+      <h1>Zielony Listek B</h1>
+      <p data-lang="pl">Darmowa aplikacja offline do nauki do egzaminu teoretycznego na prawo jazdy kat. B · Bez reklam</p>
+      <p data-lang="en">Free, ad-free offline quiz app for the Polish Category B driving theory exam</p>
+    </div>
+
+    <!-- POLISH -->
+    <div data-lang="pl">
+      <section class="card">
+        <h2>Najczęstsze pytania (FAQ)</h2>
+
+        <h3>Czy aplikacja wymaga połączenia z internetem?</h3>
+        <p>Nie. Wszystkie 2 135 pytań kategorii B oraz powiązane zdjęcia i filmy są spakowane bezpośrednio w aplikacji — działa ona w 100% offline, również w trybie samolotowym.</p>
+
+        <h3>Jak oceniany jest egzamin próbny?</h3>
+        <p>Egzamin odwzorowuje zasady egzaminu państwowego: 20 pytań z wiedzy podstawowej (10×3 pkt, 6×2 pkt, 4×1 pkt) oraz 12 pytań specjalistycznych (6×3 pkt, 4×2 pkt, 2×1 pkt), czas 25 minut, próg zdawalności 68 z 74 punktów.</p>
+
+        <h3>Jak zmienić język lub wyłączyć ścisły limit czasu na pytanie?</h3>
+        <p>Przejdź do zakładki <strong>Ustawienia i źródło</strong>. Dostępne są języki PL, EN, DE oraz UA oraz przełącznik trybu ścisłego WORD.</p>
+
+        <h3>Jak wyzerować postępy nauki?</h3>
+        <p>W zakładce <strong>Ustawienia i źródło</strong> użyj przycisku <strong>Wyzeruj postęp nauki</strong>. Wszystkie dane przechowywane są wyłącznie lokalnie na Twoim urządzeniu.</p>
+      </section>
+
+      <section class="card">
+        <h2>Źródło danych i nota prawna</h2>
+        <div class="notice">
+          Zielony Listek B jest niezależną, bezpłatną aplikacją edukacyjną pro bono. Nie jest oficjalną aplikacją Ministerstwa Infrastruktury, rządu RP ani Wojewódzkiego Ośrodka Ruchu Drogowego (WORD).
+        </div>
+        <p>
+          Pytania egzaminacyjne i multimedia pochodzą z publicznej bazy danych udostępnianej przez
+          <strong>Ministerstwo Infrastruktury</strong> na stronie
+          <a href="https://www.gov.pl/web/infrastruktura/prawo-jazdy" target="_blank" rel="noopener">gov.pl/web/infrastruktura/prawo-jazdy</a>
+          na licencji <strong>Creative Commons Uznanie Autorstwa 3.0 Polska (CC BY 3.0 PL)</strong>.
+          Minister Infrastruktury nie ponosi odpowiedzialności za dalsze ponowne wykorzystywanie udostępnionych informacji.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>Wsparcie i prywatność</h2>
+        <p>
+          Aplikacja jest projektem non-profit (pro bono) rozwijanym w wolnym czasie — indywidualna obsługa techniczna nie jest świadczona. Nowe wersje bazy pytań udostępniane są w formie bezpłatnych aktualizacji w sklepie.
+        </p>
+        <p><a href="./privacy.html">Polityka prywatności (Zero zbierania danych) &rarr;</a></p>
+      </section>
+    </div>
+
+    <!-- ENGLISH -->
+    <div data-lang="en">
+      <section class="card">
+        <h2>Frequently Asked Questions</h2>
+
+        <h3>Does the app require an internet connection?</h3>
+        <p>No. All 2,135 official Category B questions, photos, and driving clips are bundled inside the app and work 100% offline, including in Airplane Mode.</p>
+
+        <h3>How is the mock exam scored?</h3>
+        <p>It follows official Polish WORD exam rules: 20 Basic questions (10×3 pt, 6×2 pt, 4×1 pt) + 12 Specialist questions (6×3 pt, 4×2 pt, 2×1 pt), 25-minute timer, passing threshold 68 out of 74 points.</p>
+
+        <h3>How do I switch languages or toggle Strict WORD Mode?</h3>
+        <p>Open <strong>Settings &amp; Source</strong> to choose between PL, EN, DE, and UA or toggle per-question WORD timers and single-play video mode.</p>
+
+        <h3>How do I erase my progress?</h3>
+        <p>Open <strong>Settings &amp; Source</strong> and tap <strong>Reset All Progress</strong>. All progress is stored locally on your device only.</p>
+      </section>
+
+      <section class="card">
+        <h2>Official Data Source &amp; Non-Affiliation Disclaimer</h2>
+        <div class="notice">
+          Zielony Listek B is an independent, free, pro bono educational app. It is not affiliated with, endorsed by, or officially connected to the Polish Government, Ministry of Infrastructure, or WORD.
+        </div>
+        <p>
+          Exam questions and media are sourced from the public open dataset published by the Polish
+          <strong>Ministry of Infrastructure</strong> at
+          <a href="https://www.gov.pl/web/infrastruktura/prawo-jazdy" target="_blank" rel="noopener">gov.pl/web/infrastruktura/prawo-jazdy</a>
+          under the <strong>Creative Commons Attribution 3.0 Poland (CC BY 3.0 PL)</strong> license.
+          The Ministry bears no responsibility for further reuse.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>Support &amp; Privacy</h2>
+        <p>
+          This is a free, non-commercial pro bono project maintained on a best-effort basis; individual user support is not offered. Dataset refreshes are delivered as free app updates via the App Store and Google Play.
+        </p>
+        <p><a href="./privacy.html">Privacy Policy (Zero Data Collection) &rarr;</a></p>
+      </section>
+    </div>
+  </main>
+
+  <script>
+    function setLang(l) {
+      document.body.classList.toggle("lang-en", l === "en");
+      document.getElementById("btn-pl").classList.toggle("active", l === "pl");
+      document.getElementById("btn-en").classList.toggle("active", l === "en");
+    }
+  </script>
+</body>
+</html>
