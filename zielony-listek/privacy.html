@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Zielony Listek — Polityka prywatności / Privacy Policy</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #e2e8f0;
+      --accent: #15803d;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .wrap { max-width: 760px; margin: 0 auto; padding: 32px 20px 64px; }
+    .topbar { display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px; }
+    .back { color: var(--accent); text-decoration: none; font-weight: 600; font-size: 14px; }
+    .lang-btns { display: flex; gap: 6px; }
+    .lang-btn {
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      border-radius: 8px;
+      padding: 6px 12px;
+      font-weight: 700;
+      font-size: 13px;
+      cursor: pointer;
+    }
+    .lang-btn.active { background: var(--accent); border-color: var(--accent); color: #fff; }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 24px;
+    }
+    h1 { margin: 0 0 6px; font-size: 24px; }
+    .date { color: var(--muted); font-size: 13px; margin: 0 0 20px; }
+    h2 { margin: 22px 0 8px; font-size: 17px; }
+    p, li { color: var(--muted); font-size: 14px; }
+    ul { padding-left: 20px; }
+    a { color: var(--accent); }
+    [data-lang="en"] { display: none; }
+    body.lang-en [data-lang="pl"] { display: none; }
+    body.lang-en [data-lang="en"] { display: block; }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <div class="topbar">
+      <a class="back" href="./">&larr; Zielony Listek</a>
+      <div class="lang-btns">
+        <button class="lang-btn active" id="btn-pl" onclick="setLang('pl')">PL</button>
+        <button class="lang-btn" id="btn-en" onclick="setLang('en')">EN</button>
+      </div>
+    </div>
+
+    <article class="card">
+      <div data-lang="pl">
+        <h1>Polityka prywatności — Zielony Listek</h1>
+        <p class="date">Ostatnia aktualizacja: grudzień 2026</p>
+
+        <h2>1. Jakie dane zbieramy</h2>
+        <p><strong>Żadnych.</strong> Aplikacja <strong>Zielony Listek</strong> nie zbiera, nie przesyła, nie przechowuje na zewnętrznych serwerach ani nie udostępnia podmiotom trzecim żadnych danych osobowych, identyfikatorów urządzenia, danych o lokalizacji, statystyk użycia ani raportów błędów.</p>
+        <ul>
+          <li>Aplikacja <strong>nie zawiera reklam</strong> ani żadnych narzędzi analitycznych czy śledzących (SDK).</li>
+          <li>Aplikacja <strong>nie wymaga zakładania konta</strong>, logowania ani dostępu do internetu.</li>
+          <li>Historia egzaminów, statystyki odpowiedzi, zestawy i zakładki dla każdej kategorii zapisywane są <strong>wyłącznie lokalnie na Twoim urządzeniu</strong> i można je w dowolnym momencie trwale usunąć (dla wybranej kategorii lub wszystkich naraz) w Ustawieniach albo odinstalowując aplikację.</li>
+        </ul>
+
+        <h2>2. Źródło danych publicznych</h2>
+        <p>
+          Baza pytań i multimediów pochodzi z otwartych zasobów Ministerstwa Infrastruktury
+          (<a href="https://www.gov.pl/web/infrastruktura/prawo-jazdy" target="_blank" rel="noopener">gov.pl/web/infrastruktura/prawo-jazdy</a>)
+          na licencji CC BY 3.0 PL. Aplikacja jest niezależnym projektem edukacyjnym pro bono i nie jest powiązana z administracją państwową ani WORD.
+        </p>
+
+        <h2>3. Zmiany polityki prywatności</h2>
+        <p>Wszelkie aktualizacje niniejszej polityki będą publikowane na tej stronie wraz z nową datą aktualizacji.</p>
+      </div>
+
+      <div data-lang="en">
+        <h1>Privacy Policy — Zielony Listek</h1>
+        <p class="date">Last updated: December 2026</p>
+
+        <h2>1. Data We Collect</h2>
+        <p><strong>None.</strong> <strong>Zielony Listek</strong> does not collect, transmit, remotely store, or share any personal data, device identifiers, location data, usage analytics, or telemetry.</p>
+        <ul>
+          <li>There are <strong>no advertisements</strong> and <strong>no third-party analytics or tracking SDKs</strong>.</li>
+          <li>The app requires <strong>no account</strong>, no login, and no internet connection.</li>
+          <li>All quiz progress, practice sets, bookmarks, and exam history per category are stored <strong>exclusively on your device</strong> and can be permanently deleted anytime in Settings (per category or across all categories) or by uninstalling the app.</li>
+        </ul>
+
+        <h2>2. Public Data Source &amp; Non-Affiliation</h2>
+        <p>
+          Exam questions and media are sourced from the Polish Ministry of Infrastructure open dataset
+          (<a href="https://www.gov.pl/web/infrastruktura/prawo-jazdy" target="_blank" rel="noopener">gov.pl/web/infrastruktura/prawo-jazdy</a>)
+          under CC BY 3.0 PL. This is an independent pro bono educational app and is not affiliated with the Polish Government, Ministry of Infrastructure, or WORD.
+        </p>
+
+        <h2>3. Policy Updates</h2>
+        <p>Any future changes to this privacy policy will be posted on this page with an updated date.</p>
+      </div>
+    </article>
+  </main>
+
+  <script>
+    function setLang(l) {
+      document.body.classList.toggle("lang-en", l === "en");
+      document.getElementById("btn-pl").classList.toggle("active", l === "pl");
+      document.getElementById("btn-en").classList.toggle("active", l === "en");
+    }
+  </script>
+</body>
+</html>
