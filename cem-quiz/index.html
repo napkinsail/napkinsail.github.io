@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>PES Quiz — Pomoc / Support</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #e2e8f0;
+      --accent: #0f766e;
+      --accent-soft: #ccfbf1;
+      --accent-dark: #115e59;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    .wrap { max-width: 760px; margin: 0 auto; padding: 32px 20px 64px; }
+    .topbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 24px;
+      gap: 12px;
+    }
+    .back { color: var(--accent); text-decoration: none; font-weight: 600; font-size: 14px; }
+    .hero {
+      background: var(--accent);
+      color: #fff;
+      border-radius: 18px;
+      padding: 24px;
+      margin-bottom: 20px;
+    }
+    .hero h1 { margin: 0 0 6px; font-size: 26px; }
+    .hero p { margin: 0; color: var(--accent-soft); font-size: 15px; }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 22px;
+      margin-bottom: 16px;
+    }
+    h2 { margin: 0 0 10px; font-size: 18px; }
+    p, li { color: var(--muted); font-size: 14px; }
+    ul { padding-left: 20px; margin: 8px 0; }
+    a { color: var(--accent); }
+    .btn {
+      display: inline-block;
+      padding: 10px 16px;
+      border-radius: 10px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 14px;
+      background: var(--accent);
+      color: #ffffff;
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <div class="topbar">
+      <a class="back" href="../">&larr; NapkinSail</a>
+      <a class="back" href="./privacy.html">Polityka prywatności</a>
+    </div>
+
+    <section class="hero">
+      <h1>PES Quiz</h1>
+      <p>Aplikacja offline do nauki archiwalnych pytań Państwowego Egzaminu Specjalizacyjnego (CEM)</p>
+    </section>
+
+    <section class="card">
+      <h2>Funkcje aplikacji</h2>
+      <ul>
+        <li><strong>Wybór specjalizacji i sesji egzaminacyjnej</strong> — ćwicz wybraną sesję (np. <em>jesień 2026</em>) lub wszystkie sesje razem.</li>
+        <li><strong>Powiększanie ilustracji klinicznych (pinch-to-zoom)</strong> — dotknij dowolnego zdjęcia (spirometria, RTG/TK, tabele wyników), aby otworzyć podgląd pełnoekranowy z płynnym powiększaniem do 6× i przesuwaniem.</li>
+        <li><strong>Statystyki CEM i komentarze o aktualności</strong> — natychmiastowe sprawdzanie odpowiedzi, rozkład odpowiedzi zdających, wskaźnik trudności i opublikowane uwagi merytoryczne.</li>
+        <li><strong>100% offline i prywatnie</strong> — brak kont, brak reklam, brak śledzenia; postęp zapisywany wyłącznie na urządzeniu.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>Źródło pytań i zastrzeżenie medyczne</h2>
+      <p>
+        Pytania testowe, klucze odpowiedzi, ilustracje i statystyki pochodzą z publicznej bazy archiwalnych pytań
+        Centrum Egzaminów Medycznych w Łodzi (<a href="https://www.cem.edu.pl/pytcem/form_pytania_pes.php" target="_blank" rel="noopener">cem.edu.pl</a>),
+        udostępnianej na mocy art. 16rc ust. 6 ustawy o zawodach lekarza i lekarza dentysty.
+      </p>
+      <p>
+        <strong>Uwaga:</strong> Treść archiwalnych pytań może nie odpowiadać aktualnej wiedzy medycznej i nie może
+        stanowić podstawy do podejmowania decyzji diagnostyczno-terapeutycznych. Aplikacja jest niezależnym projektem
+        edukacyjnym i nie jest powiązana z Centrum Egzaminów Medycznych.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>Prywatność</h2>
+      <p>Aplikacja nie zbiera żadnych danych osobowych ani telemetrii.</p>
+      <a class="btn" href="./privacy.html">Przeczytaj Politykę prywatności</a>
+    </section>
+  </main>
+</body>
+</html>
