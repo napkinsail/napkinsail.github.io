@@ -1,0 +1,27 @@
+Przygotuj się do polskich egzaminów medycznych w pełni offline — spokojnie, bez rozpraszaczy i bez płacenia za kolejne pakiety pytań.
+
+✓ Bez reklam
+✓ Bez ukrytych kosztów i płatnych blokad
+✓ Pobierz raz, używaj na zawsze
+
+CO ZNAJDZIESZ W APLIKACJI?
+• 279 980 archiwalnych pytań testowych z oficjalnych źródeł (CEM i NIL)
+• 1 731 ilustracji klinicznych (EKG, RTG, TK, spirometria, audiogramy, zdjęcia) z płynnym powiększaniem pinch-to-zoom
+• Tryb nauki bez timera — natychmiastowe sprawdzenie odpowiedzi, statystyki zdających CEM i komentarze o aktualności, bez odliczania czasu
+• Tryb egzaminu (losowe 120 lub 200 pytań zależnie od egzaminu) — odpowiedzi ukryte do końca testu, swobodna zmiana wyboru i pełne podsumowanie wyniku
+• Podsumowanie po każdej sesji — wynik procentowy, próg zdawalności 56%, przegląd wszystkich odpowiedzi lub powtórka wyłącznie błędnych
+• Filtrowanie po konkretnych latach (np. od 2023 r., od 2020 r., od 2018 r. lub wybrane roczniki), błędnych odpowiedziach i zapisanych pytaniach
+• Szybki wybór dowolnego pytania — siatka z filtrami i bezpośredni skok do numeru pytania
+• Ostrzeżenia o danych źródłowych — wyraźne oznaczenie pytań unieważnionych, bez klucza lub z brakującą ryciną w materiale źródłowym CEM/NIL
+• 100% offline i prywatnie — brak kont, brak śledzenia, postęp zapisywany wyłącznie na urządzeniu
+
+OBSŁUGIWANE EGZAMINY I SPECJALIZACJE (77)
+
+Egzaminy lekarskie i weryfikacyjne (200 pytań / sesja):
+FEW, LDEK, LDEW, LEK, LEW
+
+Państwowy Egzamin Specjalizacyjny — PES (72 specjalizacje, 120 pytań / sesja):
+Alergologia, Anestezjologia i intensywna terapia, Angiologia, Audiologia i foniatria, Balneologia i medycyna fizykalna, Chirurgia dziecięca, Chirurgia klatki piersiowej, Chirurgia naczyniowa, Chirurgia ogólna, Chirurgia onkologiczna, Chirurgia plastyczna, Chirurgia stomatologiczna, Chirurgia szczękowo-twarzowa, Choroby płuc, Choroby płuc dzieci, Choroby wewnętrzne, Choroby zakaźne, Dermatologia i wenerologia, Diabetologia, Diagnostyka laboratoryjna, Endokrynologia, Endokrynologia ginekologiczna i rozrodczość, Endokrynologia i diabetologia dziecięca, Gastroenterologia, Gastroenterologia dziecięca, Genetyka kliniczna, Geriatria, Ginekologia onkologiczna, Hematologia, Hipertensjologia, Immunologia kliniczna, Intensywna terapia, Kardiochirurgia, Kardiologia, Kardiologia dziecięca, Medycyna nuklearna, Medycyna paliatywna, Medycyna pracy, Medycyna ratunkowa, Medycyna rodzinna, Medycyna sportowa, Mikrobiologia lekarska, Nefrologia, Nefrologia dziecięca, Neonatologia, Neurochirurgia, Neurologia, Neurologia dziecięca, Okulistyka, Onkologia i hematologia dziecięca, Onkologia kliniczna, Ortodoncja, Ortopedia i traumatologia narządu ruchu, Otorynolaryngologia, Patomorfologia, Pediatria, Perinatologia, Periodontologia, Położnictwo i ginekologia, Protetyka stomatologiczna, Psychiatria, Psychiatria dzieci i młodzieży, Radiologia i diagnostyka obrazowa, Radioterapia onkologiczna, Rehabilitacja medyczna, Reumatologia, Seksuologia, Stomatologia dziecięca, Stomatologia zachowawcza z endodoncją, Transplantologia kliniczna, Urologia dziecięca, Zdrowie publiczne
+
+ŹRÓDŁA I ZASTRZEŻENIE MEDYCZNE
+Pytania pochodzą z publicznych archiwów Centrum Egzaminów Medycznych w Łodzi (cem.edu.pl — sesje 2003–2017 i od 2023 r. dla PES oraz 2013–2026 dla LEK/LDEK) oraz Naczelnej Izby Lekarskiej (nil.org.pl — sesje PES 2018–2022). Treść archiwalnych pytań może nie odpowiadać aktualnej wiedzy medycznej i służy wyłącznie celom edukacyjnym. Aplikacja jest niezależnym projektem i nie jest powiązana z CEM ani NIL.
