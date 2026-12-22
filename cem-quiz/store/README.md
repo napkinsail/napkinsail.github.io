@@ -2,7 +2,7 @@
 
 Separate, length-validated Polish (`pl` / `pl-PL`) store listing files for **App Store Connect** and **Google Play Console**.
 
-The app's short home-screen label (`app.json` → `expo.name`) is **`MedPytania`** so it doesn't truncate under the icon, while the full marketing name is **`MedPytania: PES, LEK, LDEK i inne`** (note: 33 chars — App Store & Google Play title fields cap at 30 chars, so use **`MedPytania: PES, LEK, LDEK`** [26/30 chars] if a store rejects >30 chars).
+The app's short home-screen label (`app.json` → `expo.name`) is **`MedPytania`** so it doesn't truncate under the icon, while the store listing title on both stores is **`MedPytania: PES, LEK, LDEK`** (26/30 chars).
 
 ## Directory Layout
 

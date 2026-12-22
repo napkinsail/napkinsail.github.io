@@ -1,1 +1,1 @@
-LDEK,LEW,LDEW,FEW,pytania,testy,specjalizacja,medycyna,lekarz,kardiologia,interna,chirurgia,nauka
+LEW,LDEW,FEW,pytania,quiz,testy,egzamin,specjalizacja,medycyna,lekarz,kardiologia,interna,chirurgia
