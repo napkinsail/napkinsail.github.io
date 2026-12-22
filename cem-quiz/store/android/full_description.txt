@@ -1,12 +1,12 @@
 Przygotuj się do polskich egzaminów medycznych w pełni offline — spokojnie, bez rozpraszaczy i bez płacenia za kolejne pakiety pytań.
 
-✓ Bez reklam
-✓ Bez ukrytych kosztów i płatnych blokad
-✓ Pobierz raz, używaj na zawsze
+- Bez reklam
+- Bez ukrytych kosztów i płatnych blokad
+- Pobierz raz, używaj na zawsze
 
 CO ZNAJDZIESZ W APLIKACJI?
 • Pełna baza archiwalnych pytań testowych z oficjalnych źródeł (CEM i NIL)
-• 1 731 ilustracji klinicznych (EKG, RTG, TK, spirometria, audiogramy, zdjęcia) z płynnym powiększaniem pinch-to-zoom
+• Ilustracje kliniczne (EKG, RTG, TK, spirometria, audiogramy, zdjęcia) z płynnym powiększaniem pinch-to-zoom
 • Wyszukiwanie i zapisywanie pytań — przeszukuj pytania i odpowiedzi (z filtrem rycin i tabel), zapisuj ważne pytania na później do powtórki i sprawdzaj statystyki zdających CEM (rozkład odpowiedzi, wskaźnik trudności, moc dyskryminacyjna)
 • Kopiowanie pytań jednym kliknięciem — skopiuj pełną treść pytania z odpowiedziami A–E (np. do notatek lub asystenta AI)
 • Losowe zestawy pytań — ćwicz wybraną liczbę losowych pytań (domyślnie 20, z możliwością własnego ustawienia) z wybranego zakresu lat, bez zaburzania postępu sesji
