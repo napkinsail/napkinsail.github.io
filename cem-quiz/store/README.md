@@ -11,25 +11,25 @@ Counts exclude the final newline. The limits below are the existing project budg
 | ios/name.txt | 26 | 30 |
 | ios/subtitle.txt | 23 | 30 |
 | ios/keywords.txt | 97 | 100 |
-| ios/promotional_text.txt | 133 | 170 |
-| ios/description.txt | 3580 | 4000 |
+| ios/promotional_text.txt | 152 | 170 |
+| ios/description.txt | 3741 | 4000 |
 | android/title.txt | 26 | 30 |
-| android/short_description.txt | 71 | 80 |
-| android/full_description.txt | 3580 | 4000 |
+| android/short_description.txt | 76 | 80 |
+| android/full_description.txt | 3741 | 4000 |
 
 Use the respective release_notes.txt for the update announcement. The iOS support and privacy URL files point to the existing GitHub Pages routes. Google Play uses the same privacy URL.
 
 ## Artwork
 
-All paths are relative to [assets](../assets/). The numbered galleries cover session selection, exams, study feedback, search, the question grid, summary, exam mode, completed sessions, appearance, copying question text and zooming in on a chest X-ray. For an eight-image selection use 01, 07, 08, 10, 11, 09, 06 and 03. Add 04 and 05 for a ten-image gallery.
+All paths are relative to [assets](../assets/). Each numbered gallery contains ten screenshots. For an eight-image selection use 01, 07, 08, 10, 02, 09, 06 and 03. Add 04 and 05 for the full gallery. The exam picker remains in the video tours.
 
 | Location | Contents | Pixels |
 | --- | --- | --- |
 | icon.png | Current app icon | 512 × 512 |
-| 01–11 | Phone and website gallery | 1080 × 1920 |
-| ios-iphone/ | Eleven phone images | 1206 × 2622 |
-| ios-ipad/ | Eleven tablet images | 2064 × 2752 |
-| ios-iphone-duo/ | Eleven alternative paired compositions | 2007 × 2853 |
+| 01–10 | Phone and website gallery | 1080 × 1920 |
+| ios-iphone/ | Ten phone images | 1206 × 2622 |
+| ios-ipad/ | Ten tablet images | 2064 × 2752 |
+| ios-iphone-duo/ | Ten alternative paired compositions | 2007 × 2853 |
 | ios-marketing/ | Header and search artwork | 5244 × 2950 and 3840 × 2560 |
 | android/feature_graphic_1024x500.png | Feature graphic | 1024 × 500 |
 | android/desktop/ | Four landscape images | 1920 × 1080 |

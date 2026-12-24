@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>MedPytania – PES, LEK i LDEK offline | Pomoc</title>
-  <meta name="description" content="Ćwicz pytania CEM i NIL, rozwiąż próbny egzamin i porównaj wyniki sesji. MedPytania działa offline w jasnym i ciemnym motywie.">
+  <meta name="description" content="Ćwicz pytania CEM i NIL offline. Po pobraniu masz pełny dostęp do całej bazy i wszystkich funkcji bez reklam, dopłat i ukrytych kosztów.">
   <meta property="og:image" content="https://napkinsail.github.io/cem-quiz/assets/android/feature_graphic_1024x500.png">
   <link rel="icon" href="./assets/icon.png">
   <style>
@@ -32,14 +32,15 @@
     h2,h3 { letter-spacing:-.03em; margin:0; line-height:1.25; color:var(--ink) }
     .features,.shots { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:16px }
     .features p { margin:10px 0 0 }
-    .shots { margin:20px 0 }
+    .shots { margin:20px 0; grid-template-columns:repeat(2,minmax(0,1fr)) }
+    @media(min-width:1000px) { .shots { grid-template-columns:repeat(5,minmax(0,1fr)) } }
     figure { margin:0 }
     figcaption { text-align:center; font-size:.9rem; margin-top:6px; color:var(--text) }
     li { margin-bottom:.65em }
     ul { padding-left:1.25em }
     @media(max-width:740px) {
       .features,.hero { grid-template-columns:1fr; gap:20px }
-      .shots { grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px }
+      .shots { gap:12px }
       .demo { max-width:230px }
       .brand { font-size:1.15rem }
     }
@@ -56,7 +57,7 @@
       <div>
         <div class="brand"><img src="./assets/icon.png" alt=""> MedPytania</div>
         <h1>Przećwicz PES, LEK i LDEK offline</h1>
-        <p>Ucz się po jednym pytaniu albo rozwiąż cały arkusz. Archiwalne pytania CEM i NIL masz zawsze przy sobie, bez konta, reklam i płatnych pakietów.</p>
+        <p><strong>Bez reklam i ukrytych kosztów.</strong> Po pobraniu masz dostęp do wszystkich pytań, ilustracji i funkcji. W aplikacji nie ma płatnych treści ani zakupów.</p>
         <a class="btn" href="#ekrany">Zobacz ekrany aplikacji</a>
       </div>
       <div style="text-align:center">
@@ -101,7 +102,7 @@
           <figcaption>Kopiowanie pytania i odpowiedzi A–E</figcaption>
         </figure>
         <figure>
-          <a href="./assets/11_powiekszanie_rtg.png"><img loading="lazy" src="./assets/11_powiekszanie_rtg.png" width="1080" height="1920" alt="Powiększanie zdjęcia RTG dwoma palcami"></a>
+          <a href="./assets/02_powiekszanie_rtg.png"><img loading="lazy" src="./assets/02_powiekszanie_rtg.png" width="1080" height="1920" alt="Powiększanie zdjęcia RTG dwoma palcami"></a>
           <figcaption>Powiększanie zdjęcia RTG dwoma palcami</figcaption>
         </figure>
         <figure>
@@ -115,10 +116,6 @@
         <figure>
           <a href="./assets/03_tryb_nauki_bez_timera.png"><img loading="lazy" src="./assets/03_tryb_nauki_bez_timera.png" width="1080" height="1920" alt="Sprawdzanie odpowiedzi w trybie Nauka"></a>
           <figcaption>Sprawdzanie odpowiedzi w trybie Nauka</figcaption>
-        </figure>
-        <figure>
-          <a href="./assets/02_wybor_egzaminu.png"><img loading="lazy" src="./assets/02_wybor_egzaminu.png" width="1080" height="1920" alt="Lista egzaminów"></a>
-          <figcaption>Lista egzaminów</figcaption>
         </figure>
         <figure>
           <a href="./assets/04_lista_pytan_i_kopiowanie.png"><img loading="lazy" src="./assets/04_lista_pytan_i_kopiowanie.png" width="1080" height="1920" alt="Wyszukiwanie pytań"></a>
