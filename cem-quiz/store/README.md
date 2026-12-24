@@ -21,7 +21,7 @@ Use the respective release_notes.txt for the update announcement. The iOS suppor
 
 ## Artwork
 
-All paths are relative to [assets](../assets/). Each numbered gallery contains ten screenshots. Start with the session list (01) and exam picker (02). For an eight-image selection use 01, 02, 07, 08, 10, 05, 09 and 06. Add 03 and 04 for the full gallery. The question grid remains in the video tours.
+All paths are relative to [assets](../assets/). Each numbered gallery contains ten screenshots. Start with the session list (01) and exam picker (02). For an eight-image selection use 01, 02, 07, 08, 10, 09, 05 and 06. Add 03 and 04 for the full gallery. Screenshot 05 shows the question grid and 09 shows X-ray zoom. The appearance settings remain in the video tours.
 
 | Location | Contents | Pixels |
 | --- | --- | --- |
