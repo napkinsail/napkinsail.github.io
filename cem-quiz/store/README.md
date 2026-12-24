@@ -11,11 +11,11 @@ Counts exclude the final newline. The limits below are the existing project budg
 | ios/name.txt | 26 | 30 |
 | ios/subtitle.txt | 23 | 30 |
 | ios/keywords.txt | 97 | 100 |
-| ios/promotional_text.txt | 152 | 170 |
-| ios/description.txt | 3741 | 4000 |
+| ios/promotional_text.txt | 153 | 170 |
+| ios/description.txt | 3835 | 4000 |
 | android/title.txt | 26 | 30 |
-| android/short_description.txt | 76 | 80 |
-| android/full_description.txt | 3741 | 4000 |
+| android/short_description.txt | 75 | 80 |
+| android/full_description.txt | 3835 | 4000 |
 
 Use the respective release_notes.txt for the update announcement. The iOS support and privacy URL files point to the existing GitHub Pages routes. Google Play uses the same privacy URL.
 
