@@ -1,0 +1,1 @@
+Nowy tryb Egzamin pozwala rozwiązać arkusz bez podpowiedzi. Ukończone sesje mają teraz puchar i wynik na liście. Możesz też wybrać jasny, ciemny lub systemowy motyw aplikacji.

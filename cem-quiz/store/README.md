@@ -1,49 +1,46 @@
-# Store Listing Metadata — MedPytania (iOS & Android)
+# MedPytania – PES, LEK, LDEK
 
-Separate, length-validated Polish (`pl` / `pl-PL`) store listing files for **App Store Connect** and **Google Play Console**.
+Polish copy and artwork for the MedPytania support page, App Store Connect and Google Play. The app label remains MedPytania. Both store titles remain “MedPytania: PES, LEK, LDEK”.
 
-The app's short home-screen label (`app.json` → `expo.name`) is **`MedPytania`** so it doesn't truncate under the icon, while the store listing title on both stores is **`MedPytania: PES, LEK, LDEK`** (26/30 chars).
+## Store copy
 
-## Directory Layout
+Counts exclude the final newline. The limits below are the existing project budgets.
 
-| Store | File | Limit | Used in |
-| --- | --- | --- | --- |
-| **iOS** | `ios/name.txt` | 27 / 30 | App Store Connect → *App Information → Name* |
-| **iOS** | `ios/subtitle.txt` | 26 / 30 | App Store Connect → *App Information → Subtitle* |
-| **iOS** | `ios/keywords.txt` | 97 / 100 | App Store Connect → *Version → Keywords* (no words duplicated from Name/Subtitle) |
-| **iOS** | `ios/promotional_text.txt` | 160 / 170 | App Store Connect → *Version → Promotional Text* (editable anytime without review) |
-| **iOS** | `ios/description.txt` | 3756 / 4000 | App Store Connect → *Version → Description* (includes all 77 exams + no-ads / no-hidden-costs claims) |
-| **iOS** | `ios/support_url.txt` | URL | App Store Connect → *Support URL* |
-| **iOS** | `ios/privacy_url.txt` | URL | App Store Connect → *Privacy Policy URL* |
-| **Android** | `android/title.txt` | 27 / 30 | Google Play Console → *Main store listing → App name* |
-| **Android** | `android/short_description.txt` | 78 / 80 | Google Play Console → *Main store listing → Short description* |
-| **Android** | `android/full_description.txt` | 3756 / 4000 | Google Play Console → *Main store listing → Full description* (includes all 77 exams) |
+| File | Characters | Budget |
+| --- | ---: | ---: |
+| ios/name.txt | 26 | 30 |
+| ios/subtitle.txt | 23 | 30 |
+| ios/keywords.txt | 97 | 100 |
+| ios/promotional_text.txt | 133 | 170 |
+| ios/description.txt | 3463 | 4000 |
+| android/title.txt | 26 | 30 |
+| android/short_description.txt | 71 | 80 |
+| android/full_description.txt | 3463 | 4000 |
 
-## Marketing Assets (Icon, Screenshots, GIF)
+Use the respective release_notes.txt for the update announcement. The iOS support and privacy URL files point to the existing GitHub Pages routes. Google Play uses the same privacy URL.
 
-Stored in [`../assets/`](../assets/) (`napkinsail/napkinsail.github.io/cem-quiz/assets/`):
-- `icon.png` (`512 × 512` app icon — PES / LEK quiz card)
-- `01_glowny_ekran_pes_quiz.png` … `05_podsumowanie_sesji.png` (`1080 × 1920` screenshots for Google Play & landing page)
-- `ios-iphone/01_glowny_ekran_pes_quiz.png` … `05_podsumowanie_sesji.png` (`1290 × 2796` App Store Connect iPhone 6.7"/6.5" screenshots)
-- `ios-ipad/01_glowny_ekran_pes_quiz.png` … `05_podsumowanie_sesji.png` (`2064 × 2752` App Store Connect iPad 13" screenshots)
-- `pes_quiz_features.gif` (animated feature tour)
+## Artwork
 
-## How to Use When Publishing
+All paths are relative to [assets](../assets/). The numbered galleries cover session selection, exams, study feedback, search, the question grid, summary, exam mode, completed sessions and appearance. To lead with the new features, use 01, 07, 08, 09, 06, 03, 02, 04, 05. For an eight-image selection, omit 02.
 
-### Option A: Manual Copy & Paste (fastest for first release)
-1. **iOS (App Store Connect):**
-   - Open your app → **App Information** (language: *Polish*): paste `ios/name.txt` and `ios/subtitle.txt`.
-   - Open the new version (e.g. `1.0.0`): paste `ios/promotional_text.txt`, `ios/description.txt`, `ios/keywords.txt`, `ios/support_url.txt`, and `ios/privacy_url.txt`.
-   - Upload the 5 PNGs from `assets/ios-iphone/` (`1290 × 2796`) under *iPhone 6.7"/6.5" Display*.
-   - Upload the 5 PNGs from `assets/ios-ipad/` (`2064 × 2752`) under *iPad 13" Display*.
-2. **Android (Google Play Console):**
-   - Open your app → **Grow → Store presence → Main store listing** (*Polish (Poland) — pl-PL*): paste `android/title.txt`, `android/short_description.txt`, and `android/full_description.txt`.
-   - Upload `icon.png` and the 5 phone screenshots (`1080 × 1920`) from `assets/`.
-   - Under *App content → Privacy policy*, use `https://napkinsail.github.io/cem-quiz/privacy.html`.
+| Location | Contents | Pixels |
+| --- | --- | --- |
+| icon.png | Current app icon | 512 × 512 |
+| 01–09 | Phone and website gallery | 1080 × 1920 |
+| ios-iphone/ | Nine phone images | 1206 × 2622 |
+| ios-ipad/ | Nine tablet images | 2064 × 2752 |
+| ios-iphone-duo/ | Nine alternative paired compositions | 2007 × 2853 |
+| ios-marketing/ | Header and search artwork | 5244 × 2950 and 3840 × 2560 |
+| android/feature_graphic_1024x500.png | Feature graphic | 1024 × 500 |
+| android/desktop/ | Four landscape images | 1920 × 1080 |
+| android/foldable/ | Four layouts | 1600 × 1600, 1920 × 1440 and 1200 × 1920 |
 
-### Option B: Automated Upload (Fastlane / CLI)
-These files match standard Fastlane directory conventions:
-- **iOS (`deliver`):** copy `ios/*.txt` into `fastlane/metadata/pl/` and run `fastlane deliver --skip_binary_upload`.
-- **Android (`supply`):** copy `android/*.txt` into `fastlane/metadata/android/pl-PL/` and run `fastlane supply --skip_upload_aab`.
+## Feature tours
 
-> **Tip:** When adding new exams or specializations in future releases, update `ios/description.txt` and `android/full_description.txt` in the same PR so both store listings stay accurate and under the 4,000-character limit.
+Both QuickTime files use H.264 at 30 fps with a silent stereo AAC track. Each tour lasts 27.5 seconds.
+
+- [iPhone MOV](../assets/ios-iphone/medpytania_preview_886x1920.mov) at 886 × 1920
+- [iPad MOV](../assets/ios-ipad/medpytania_preview_1200x1600.mov) at 1200 × 1600
+- [Looping GIF](../assets/pes_quiz_features.gif) at 460 × 820
+
+The screenshots come from the Expo web build at app commit 9a08324. They show archived cardiology questions and illustrative progress in a local browser profile. The tours animate these captures. Check the target device layouts and store upload requirements before submission.

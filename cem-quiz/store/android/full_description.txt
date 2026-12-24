@@ -1,20 +1,21 @@
-Przygotuj się do polskich egzaminów medycznych w pełni offline — spokojnie, bez rozpraszaczy i bez płacenia za kolejne pakiety pytań.
+Przygotuj się do PES, LEK, LDEK, LEW, LDEW lub FEW. Wybierz rok i sesję, a potem zdecyduj, czy chcesz ćwiczyć pojedyncze pytania, czy rozwiązać cały arkusz.
 
-- Bez reklam
-- Bez ukrytych kosztów i płatnych blokad
-- Pobierz raz, używaj na zawsze
+NAUKA I EGZAMIN
+• W trybie Nauka od razu sprawdzisz odpowiedź. Przy pytaniach ze statystykami CEM zobaczysz też, jak odpowiadali inni.
+• W trybie Egzamin po zaznaczeniu odpowiedzi masz dwie sekundy, zanim pojawi się kolejne pytanie. Poprawne odpowiedzi sprawdzisz po zakończeniu.
+• Każdy tryb zapisuje postęp osobno. Zakładki są wspólne.
 
-CO ZNAJDZIESZ W APLIKACJI?
-• Pełna baza archiwalnych pytań testowych z oficjalnych źródeł (CEM i NIL)
-• Ilustracje kliniczne (EKG, RTG, TK, spirometria, audiogramy, zdjęcia) z płynnym powiększaniem pinch-to-zoom
-• Wyszukiwanie i zapisywanie pytań — przeszukuj pytania i odpowiedzi (z filtrem rycin i tabel), zapisuj ważne pytania na później do powtórki i sprawdzaj statystyki zdających CEM (rozkład odpowiedzi, wskaźnik trudności, moc dyskryminacyjna)
-• Kopiowanie pytań jednym kliknięciem — skopiuj pełną treść pytania z odpowiedziami A–E (np. do notatek lub asystenta AI)
-• Losowe zestawy pytań — ćwicz wybraną liczbę losowych pytań (domyślnie 20, z możliwością własnego ustawienia) z wybranego zakresu lat, bez zaburzania postępu sesji
-• Podsumowanie po każdej sesji — wynik procentowy oraz szybki przegląd wszystkich, błędnych, zapisanych i unieważnionych odpowiedzi
-• Filtrowanie po konkretnych latach (np. od 2025 r., od 2020 r., od 2015 r. lub wybrane roczniki), błędnych odpowiedziach i zapisanych pytaniach
-• Siatka wyboru dowolnego pytania — kolorowe filtry (wszystkie, bez odp., błędne, zapisane, unieważnione) i natychmiastowy skok do wybranego numeru
-• Ostrzeżenia o danych źródłowych — wyraźne oznaczenie pytań unieważnionych, bez klucza lub z brakującą ryciną w materiale źródłowym CEM/NIL
-• 100% offline i prywatnie — brak kont, brak śledzenia, postęp zapisywany wyłącznie na urządzeniu
+WYNIKI I POWTÓRKI
+• Puchar na liście sesji oznacza ukończony arkusz. Obok zobaczysz wynik i odsetek błędów. W trybie Egzamin sprawdzisz też liczbę ukończonych sesji.
+• W podsumowaniu możesz przejrzeć odpowiedzi, wrócić do błędów lub otworzyć zapisane pytania.
+• Wybierz numer pytania z siatki albo wylosuj zestaw o wybranej długości.
+
+PYTANIA Z ARCHIWÓW CEM I NIL
+• Szukaj w pytaniach i odpowiedziach. Filtruj pytania z rycinami lub tabelami, powiększaj obrazy i kopiuj treść do notatek.
+• Aplikacja oznacza pytania unieważnione, brak klucza i brakujące ilustracje.
+• Wybierz jasny lub ciemny motyw albo dopasuj wygląd do ustawień urządzenia.
+
+Cała baza działa offline. Bez konta, reklam, śledzenia i płatnych pakietów pytań. Postęp zostaje na urządzeniu.
 
 OBSŁUGIWANE EGZAMINY I SPECJALIZACJE (77)
 
