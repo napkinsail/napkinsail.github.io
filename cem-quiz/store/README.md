@@ -37,10 +37,10 @@ All paths are relative to [assets](../assets/). Each numbered gallery contains t
 
 ## Feature tours
 
-Both QuickTime files use H.264 at 30 fps with a silent stereo AAC track. Each tour lasts 29.5 seconds.
+Both QuickTime files use H.264 at 30 fps with a silent stereo AAC track. Each tour lasts 29.5 seconds. The first gallery image appears at 0:00 and stays on screen for 6.1 seconds. Select 0:00 as the poster frame in players that offer that option.
 
 - [iPhone MOV](../assets/ios-iphone/medpytania_preview_886x1920.mov) at 886 × 1920
 - [iPad MOV](../assets/ios-ipad/medpytania_preview_1200x1600.mov) at 1200 × 1600
 - [Looping GIF](../assets/pes_quiz_features.gif) at 460 × 820
 
-The screenshots come from the Expo web build at app commit 9a08324. They show archived cardiology and paediatric pulmonology questions and illustrative progress in a local browser profile. The tours slide horizontally between scenes. The copy demonstration shows the app’s clipboard confirmation. Animated touch markers and the native mobile hint illustrate the pinch gesture on the web viewer. Check the target device layouts and store upload requirements before submission.
+The screenshots come from the Expo web build at app commit 9a08324. They show an ECG in the cardiology search results, a formula question from emergency medicine and a chest X-ray from paediatric pulmonology. The progress shown is illustrative. The tours slide horizontally between scenes. The copy demonstration shows the app’s clipboard confirmation. Animated touch markers and the native mobile hint illustrate the pinch gesture on the web viewer. Check the target device layouts and store upload requirements before submission.
