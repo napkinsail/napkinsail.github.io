@@ -11,7 +11,9 @@ WYNIKI I POWTÓRKI
 • Wybierz numer pytania z siatki albo wylosuj zestaw o wybranej długości.
 
 PYTANIA Z ARCHIWÓW CEM I NIL
-• Szukaj w pytaniach i odpowiedziach. Filtruj pytania z rycinami lub tabelami, powiększaj obrazy i kopiuj treść do notatek.
+• Szukaj w pytaniach i odpowiedziach. Filtruj zadania z rycinami lub tabelami.
+• Dotknij zdjęcia RTG i rozsuń dwa palce, by przyjrzeć się szczegółom.
+• Stuknij „Kopiuj”, by skopiować treść pytania z odpowiedziami A–E i wkleić ją do notatek.
 • Aplikacja oznacza pytania unieważnione, brak klucza i brakujące ilustracje.
 • Wybierz jasny lub ciemny motyw albo dopasuj wygląd do ustawień urządzenia.
 
