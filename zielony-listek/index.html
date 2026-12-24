@@ -4,7 +4,15 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Zielony Listek — Pomoc / Support</title>
+  <link rel="icon" href="./assets/icon.png">
+  <meta property="og:image" content="https://napkinsail.github.io/zielony-listek/assets/android/feature_graphic_1024x500.png">
   <style>
+    .gallery { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:12px; }
+    .gallery img { display:block; width:100%; height:auto; border-radius:12px; }
+    .gallery a:focus-visible { outline:3px solid var(--accent); }
+    .hero img { float:right; border-radius:18px; margin:0 0 8px 12px; }
+    @media(max-width:540px){.gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}}
+
     :root {
       --bg: #f8fafc;
       --surface: #ffffff;
@@ -89,10 +97,26 @@
     </div>
 
     <div class="hero">
+      <img src="./assets/icon.png" width="64" height="64" alt="">
       <h1>Zielony Listek</h1>
       <p data-lang="pl">Darmowa aplikacja offline do egzaminu teoretycznego na prawo jazdy (wszystkie 12 kategorii) · Bez reklam</p>
       <p data-lang="en">Free, ad-free offline quiz app for the Polish driving theory exam (all 12 categories)</p>
     </div>
+
+    <section class="card">
+      <h2 data-lang="pl">Zobacz, jak działa aplikacja</h2>
+      <h2 data-lang="en">Explore the app</h2>
+      <div class="gallery">
+        <a href="./assets/01_start.png"><img width="1080" height="1920" loading="lazy" src="./assets/01_start.png" alt="Ekran główny"></a>
+        <a href="./assets/02_kategorie.png"><img width="1080" height="1920" loading="lazy" src="./assets/02_kategorie.png" alt="Wybór kategorii"></a>
+        <a href="./assets/03_zestawy.png"><img width="1080" height="1920" loading="lazy" src="./assets/03_zestawy.png" alt="Zestawy pytań"></a>
+        <a href="./assets/04_pytanie.png"><img width="1080" height="1920" loading="lazy" src="./assets/04_pytanie.png" alt="Pytanie ze zdjęciem"></a>
+        <a href="./assets/05_powtorka.png"><img width="1080" height="1920" loading="lazy" src="./assets/05_powtorka.png" alt="Filtry i powtórki"></a>
+        <a href="./assets/06_jezyki.png"><img width="1080" height="1920" loading="lazy" src="./assets/06_jezyki.png" alt="Wybór języka"></a>
+      </div>
+      <p data-lang="pl"><a href="./assets/zielony_listek_features.gif">Obejrzyj pokaz ekranów (GIF)</a></p>
+      <p data-lang="en"><a href="./assets/zielony_listek_features.gif">Watch the screen tour (GIF)</a></p>
+    </section>
 
     <!-- POLISH -->
     <div data-lang="pl">
@@ -179,6 +203,7 @@
 
   <script>
     function setLang(l) {
+      document.documentElement.lang = l;
       document.body.classList.toggle("lang-en", l === "en");
       document.getElementById("btn-pl").classList.toggle("active", l === "pl");
       document.getElementById("btn-en").classList.toggle("active", l === "en");
