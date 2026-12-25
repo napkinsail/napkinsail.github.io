@@ -11,11 +11,11 @@ Counts exclude the final newline. The limits below are the existing project budg
 | ios/name.txt | 26 | 30 |
 | ios/subtitle.txt | 23 | 30 |
 | ios/keywords.txt | 97 | 100 |
-| ios/promotional_text.txt | 153 | 170 |
-| ios/description.txt | 3835 | 4000 |
+| ios/promotional_text.txt | 138 | 170 |
+| ios/description.txt | 3858 | 4000 |
 | android/title.txt | 26 | 30 |
-| android/short_description.txt | 75 | 80 |
-| android/full_description.txt | 3835 | 4000 |
+| android/short_description.txt | 65 | 80 |
+| android/full_description.txt | 3858 | 4000 |
 
 Use the respective release_notes.txt for the update announcement. The iOS support and privacy URL files point to the existing GitHub Pages routes. Google Play uses the same privacy URL.
 
@@ -37,7 +37,7 @@ All paths are relative to [assets](../assets/). Each numbered gallery contains t
 
 ## Feature tours
 
-Both QuickTime files use H.264 at 30 fps with a silent stereo AAC track. Each tour lasts 29.5 seconds. The first gallery image appears at 0:00 and stays on screen for 6.1 seconds. Select 0:00 as the poster frame in players that offer that option.
+Both QuickTime files use H.264 at 30 fps with a silent stereo AAC track. Each tour lasts 24.5 seconds. The first gallery image appears at 0:00 and stays on screen for 1.1 seconds. Select 0:00 as the poster frame in players that offer that option.
 
 - [iPhone MOV](../assets/ios-iphone/medpytania_preview_886x1920.mov) at 886 × 1920
 - [iPad MOV](../assets/ios-ipad/medpytania_preview_1200x1600.mov) at 1200 × 1600
