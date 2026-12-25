@@ -1,19 +1,21 @@
-Masz kilka minut w autobusie? Rozwiąż zestaw pytań. Chcesz sprawdzić, czy zdążysz na egzaminie? Uruchom próbę z zegarem. Zielony Listek działa bez internetu, także wtedy, gdy pytanie zawiera zdjęcie lub film.
+Ucz się do egzaminu teoretycznego na prawo jazdy i rozwiązuj egzaminy próbne offline. Bez reklam. Bez zakładania konta.
+
+Po zainstalowaniu aplikacji masz pod ręką wszystkie pytania, zdjęcia i filmy. Nawet w trybie samolotowym możesz przećwiczyć kilka pytań albo rozwiązać cały egzamin na czas.
 
 Wybierz swoją kategorię
-W aplikacji znajdziesz 3 518 pytań z 12 kategorii — A, A1, A2, AM, B, B1, C, C1, D, D1, T i PT. Pytania mogą należeć do kilku kategorii. Dla kategorii B masz do dyspozycji 2 135 pytań w 67 zestawach. Możesz zmienić kategorię i wrócić do wcześniejszych wyników.
+W aplikacji znajdziesz 3 518 pytań z 12 kategorii – A, A1, A2, AM, B, B1, C, C1, D, D1, T i PT. Pytania mogą należeć do kilku kategorii. Dla kategorii B masz do dyspozycji 2 135 pytań w 67 zestawach. Możesz zmienić kategorię i wrócić do wcześniejszych wyników.
 
 Zacznij od nauki
 • Rozwiązuj zestawy liczące do 32 pytań. W ramach jednej kategorii pytania nie powtarzają się między zestawami.
 • Ćwicz odpowiedzi TAK lub NIE oraz wybór jednej z trzech odpowiedzi.
 • Zaznacz pytania, do których chcesz wrócić. W osobnej powtórce znajdziesz te, przy których zdarzył Ci się błąd.
-• Wybierz pytania za 3 punkty lub skup się na tych, których jeszcze nie było w Twoich ćwiczeniach.
+• Po każdej odpowiedzi od razu zobaczysz, która opcja jest poprawna.
 
 Sprawdź się na czas
 Egzamin próbny składa się z 20 pytań podstawowych i 12 specjalistycznych. Masz 25 minut, a do zaliczenia potrzeba 68 z 74 punktów. Włącz tryb ścisły, aby ćwiczyć z limitem czasu na każde pytanie i jednokrotnym odtwarzaniem filmu. W historii sprawdzisz wyniki poprzednich prób.
 
 Ucz się w swoim języku
-W ustawieniach wybierzesz język polski, angielski, niemiecki lub ukraiński. Twoje postępy zostają na urządzeniu. Nie musisz zakładać konta. Aplikacja nie wyświetla reklam.
+W ustawieniach wybierzesz język polski, angielski, niemiecki lub ukraiński. Twoje postępy zostają na urządzeniu.
 
 Źródło pytań i multimediów
 Ministerstwo Infrastruktury, katalog 07/2026, multimedia 10/2026, licencja CC BY 3.0 PL.
