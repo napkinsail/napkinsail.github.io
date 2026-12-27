@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Regulamin — MedPytania: PES, LEK, LDEK (Android i iOS)</title>
+  <meta name="description" content="Regulamin aplikacji mobilnej MedPytania: PES, LEK, LDEK dla systemów Android oraz iOS/iPadOS: zasady korzystania, działanie offline, brak opłat i reklam, prawa autorskie." />
+  <link rel="icon" href="./assets/icon.png" />
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #e2e8f0;
+      --accent: #0f766e;
+      --accent-soft: #ccfbf1;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .wrap { max-width: 760px; margin: 0 auto; padding: 32px 20px 64px; }
+    .topbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 24px;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .nav-links { display: flex; gap: 14px; flex-wrap: wrap; }
+    .back { color: var(--accent); text-decoration: none; font-weight: 600; font-size: 14px; }
+    .back:hover { text-decoration: underline; }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px;
+    }
+    .badge {
+      display: inline-block;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-weight: 700;
+      font-size: 12px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+    h1 { margin: 0 0 6px; font-size: 26px; letter-spacing: -0.02em; line-height: 1.25; }
+    .date { color: var(--muted); font-size: 13px; margin: 0 0 14px; }
+    .lead {
+      color: var(--text);
+      font-size: 14px;
+      background: #f0fdfa;
+      border: 1px solid #99f6e4;
+      border-radius: 12px;
+      padding: 12px 14px;
+      margin: 0 0 22px;
+    }
+    .toc {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin: 0 0 24px;
+      padding-bottom: 18px;
+      border-bottom: 1px solid var(--border);
+    }
+    .toc a {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--accent);
+      text-decoration: none;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 4px 10px;
+    }
+    .toc a:hover { border-color: var(--accent); }
+    h2 {
+      margin: 24px 0 8px;
+      font-size: 17px;
+      color: var(--text);
+      scroll-margin-top: 16px;
+    }
+    p, li { color: var(--muted); font-size: 14px; }
+    p { margin: 0 0 10px; }
+    ul, ol { margin: 0 0 12px; padding-left: 20px; }
+    li { margin-bottom: 6px; }
+    a { color: var(--accent); }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 12.5px;
+      background: var(--bg);
+      padding: 1px 5px;
+      border-radius: 5px;
+      border: 1px solid var(--border);
+    }
+    footer {
+      margin-top: 24px;
+      font-size: 12.5px;
+      color: var(--muted);
+      text-align: center;
+    }
+    @media (max-width: 540px) {
+      .card { padding: 20px; }
+      h1 { font-size: 22px; }
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <div class="topbar">
+      <a class="back" href="./">&larr; MedPytania: PES, LEK, LDEK</a>
+      <div class="nav-links">
+        <a class="back" href="./privacy.html">Polityka prywatności</a>
+        <a class="back" href="../">NapkinSail</a>
+      </div>
+    </div>
+
+    <article class="card">
+      <span class="badge">Android &amp; iOS · Offline · Bez reklam i opłat</span>
+      <h1>Regulamin aplikacji MedPytania: PES, LEK, LDEK</h1>
+      <p class="date">Data aktualizacji: 27 grudnia 2026 r.</p>
+      <p class="lead">
+        Niniejszy Regulamin dotyczy aplikacji <strong>MedPytania: PES, LEK, LDEK</strong> w wersjach na systemy
+        <strong>Android</strong> oraz <strong>iOS / iPadOS</strong>. Aplikacja jest bezpłatna, działa w pełni offline,
+        nie wymaga zakładania konta, nie zawiera reklam ani subskrypcji i nie zbiera żadnych danych osobowych.
+        Zasady prywatności opisuje <a href="./privacy.html">Polityka prywatności</a>.
+      </p>
+
+      <nav class="toc" aria-label="Spis treści">
+        <a href="#s1">§1 Postanowienia ogólne</a>
+        <a href="#s2">§2 Usługi</a>
+        <a href="#s3">§3 Wymagania techniczne</a>
+        <a href="#s4">§4 Zasady korzystania</a>
+        <a href="#s5">§5 Brak opłat i reklam</a>
+        <a href="#s6">§6 Uwagi i reklamacje</a>
+        <a href="#s7">§7 Odpowiedzialność</a>
+        <a href="#s8">§8 Prawa autorskie i źródła</a>
+        <a href="#s9">§9 Prywatność</a>
+        <a href="#s10">§10 Zmiany Regulaminu</a>
+        <a href="#s11">§11 Postanowienia końcowe</a>
+      </nav>
+
+      <h2 id="s1">§1 Postanowienia ogólne</h2>
+      <p>1.1. Regulamin określa zasady korzystania z aplikacji mobilnej <strong>„MedPytania: PES, LEK, LDEK”</strong> (identyfikator pakietu: <code>io.github.napkinsail.cemquiz</code>, dalej: <strong>Aplikacja</strong>) udostępnianej jednocześnie na urządzenia z systemem <strong>Android</strong> oraz <strong>iOS / iPadOS</strong>.</p>
+      <p>1.2. Aplikacja jest udostępniana jako niezależny, niekomercyjny projekt edukacyjny w ramach inicjatywy <strong>NapkinSail</strong> (dalej: <strong>Wydawca</strong>). Strona informacyjna projektu: <a href="https://napkinsail.github.io/cem-quiz/">napkinsail.github.io/cem-quiz</a>.</p>
+      <p>1.3. <strong>Użytkownik</strong> to każda osoba korzystająca z Aplikacji. <strong>Sklep</strong> oznacza odpowiednio platformę <strong>Google Play</strong> (prowadzoną przez Google) dla systemu Android albo <strong>App Store</strong> (prowadzoną przez Apple) dla systemu iOS / iPadOS, z których pobierana i aktualizowana jest Aplikacja.</p>
+      <p>1.4. Aplikacja nie wymaga zakładania konta ani logowania. Korzystanie z Aplikacji oraz wszystkich jej funkcji jest w pełni bezpłatne.</p>
+      <p>1.5. Regulamin jest dostępny bezpłatnie w Aplikacji (ekran pierwszego uruchomienia oraz stopka ekranu głównego) oraz pod adresem <a href="https://napkinsail.github.io/cem-quiz/terms.html">https://napkinsail.github.io/cem-quiz/terms.html</a>, gdzie można go zapisać lub wydrukować.</p>
+
+      <h2 id="s2">§2 Usługi i zakres funkcjonalności</h2>
+      <p>2.1. Wydawca udostępnia w Aplikacji nieodpłatnie i w trybie offline:</p>
+      <ul>
+        <li>bazę archiwalnych pytań egzaminacyjnych PES, LEK, LDEK, LEW, LDEW oraz FEW wraz z kluczami odpowiedzi i dostępnymi ilustracjami;</li>
+        <li>tryb <em>Nauka</em> (natychmiastowe sprawdzanie odpowiedzi) oraz tryb <em>Egzamin</em>;</li>
+        <li>wybór specjalizacji, filtrowanie sesji i roczników, losowanie zestawów pytań;</li>
+        <li>wyszukiwanie w treści pytań i odpowiedzi, zakładki (zapisane pytania), powiększanie rycin oraz kopiowanie treści pytania;</li>
+        <li>lokalne zapisywanie postępu nauki oraz dostęp do statystyk odpowiedzi (jeśli zostały opublikowane w źródle).</li>
+      </ul>
+      <p>2.2. Korzystanie z Aplikacji rozpoczyna się z chwilą jej pobrania i zaakceptowania niniejszego Regulaminu oraz Polityki prywatności przy pierwszym uruchomieniu.</p>
+      <p>2.3. Możesz zakończyć korzystanie z Aplikacji w każdej chwili poprzez jej odinstalowanie z urządzenia.</p>
+
+      <h2 id="s3">§3 Wymagania techniczne</h2>
+      <p>3.1. Do korzystania z Aplikacji potrzebujesz:</p>
+      <ul>
+        <li>telefonu lub tabletu z systemem <strong>Android</strong> albo <strong>iOS / iPadOS</strong> w wersji nie niższej niż wymagana przez aktualną wersję Aplikacji (szczegółowe wymagania systemowe podają strony Aplikacji w Google Play oraz App Store);</li>
+        <li>konta w odpowiednim Sklepie (Google Play lub App Store) wyłącznie w celu pobrania i aktualizowania Aplikacji;</li>
+        <li>odpowiedniej ilości wolnej pamięci urządzenia dla lokalnej bazy pytań, multimediów i zapisanego postępu.</li>
+      </ul>
+      <p>3.2. <strong>Połączenie z internetem nie jest wymagane do korzystania z Aplikacji.</strong> Wszystkie pytania, ryciny i funkcje działają lokalnie (offline), również w trybie samolotowym. Dostęp do internetu jest potrzebny jedynie do pobrania lub aktualizacji Aplikacji ze Sklepu oraz do otwarcia zewnętrznych linków (np. Regulaminu, Polityki prywatności lub stron źródeł publicznych).</p>
+      <p>3.3. Wydawca może w kolejnych wersjach Aplikacji podnosić minimalną wymaganą wersję systemu operacyjnego i nie ma obowiązku przygotowywać aktualizacji dla starszych wersji systemów Android lub iOS / iPadOS. Na urządzeniu niespełniającym nowych wymagań już zainstalowana wersja może działać dalej offline, lecz bez nowych aktualizacji i poprawek.</p>
+      <p>3.4. Aplikacja nie utrzymuje połączeń z własnymi serwerami Wydawcy. Zalecamy aktualizowanie systemu operacyjnego i Aplikacji za pośrednictwem oficjalnego Sklepu w celu zachowania bezpieczeństwa urządzenia.</p>
+
+      <h2 id="s4">§4 Zasady korzystania</h2>
+      <p>4.1. Użytkownik zobowiązuje się do korzystania z Aplikacji zgodnie z obowiązującym prawem, zasadami współżycia społecznego oraz niniejszym Regulaminem.</p>
+      <p>4.2. Zabronione jest podejmowanie działań ingerujących w integralność lub działanie Aplikacji, w tym usuwanie oznaczeń źródeł lub autorstwa oraz obchodzenie ograniczeń platformowych Sklepów.</p>
+      <p>4.3. Korzystając z Aplikacji na urządzeniach Android lub iOS / iPadOS, Użytkownik przestrzega również odpowiednich warunków korzystania obowiązujących w Google Play lub Apple App Store.</p>
+
+      <h2 id="s5">§5 Brak opłat, subskrypcji i reklam</h2>
+      <p>5.1. Aplikacja jest w całości <strong>bezpłatna</strong>. Nie zawiera żadnych płatnych funkcji, subskrypcji, zakupów wewnątrz aplikacji (in-app purchases), okresów próbnych ani automatycznego odnawiania płatności.</p>
+      <p>5.2. Aplikacja <strong>nie wyświetla reklam</strong> (ani spersonalizowanych, ani kontekstowych).</p>
+      <p>5.3. Z uwagi na brak jakichkolwiek płatności Aplikacja nie przetwarza danych płatniczych i nie stosuje się do niej postanowień dotyczących anulowania subskrypcji ani zwrotów środków.</p>
+
+      <h2 id="s6">§6 Zgłaszanie uwag i reklamacji</h2>
+      <p>6.1. Uwagi dotyczące działania Aplikacji, błędy w wyświetlaniu treści lub pytania związane z niniejszym Regulaminem można zgłaszać za pośrednictwem funkcji opinii/wsparcia na stronie Aplikacji w Sklepie Google Play lub App Store albo poprzez stronę projektu <a href="https://napkinsail.github.io/cem-quiz/">napkinsail.github.io/cem-quiz</a>.</p>
+      <p>6.2. Kwestie techniczne związane z samym działaniem Sklepu (np. pobieranie lub aktualizacja na koncie Google lub Apple) rozpatrywane są odpowiednio przez Google lub Apple zgodnie z zasadami Sklepu.</p>
+      <p>6.3. Konsument ma możliwość skorzystania z pozasądowych sposobów rozpatrywania reklamacji i dochodzenia roszczeń, m.in. za pośrednictwem miejskiego lub powiatowego rzecznika konsumentów albo wojewódzkiego inspektoratu Inspekcji Handlowej.</p>
+
+      <h2 id="s7">§7 Odpowiedzialność i zastrzeżenie medyczne</h2>
+      <p>7.1. Wydawca dokłada starań, aby zawartość Aplikacji wiernie odzwierciedlała publicznie dostępne źródła, jednak pytania archiwalne (w tym sesje 2018–2022 przetworzone z plików PDF NIL) mają <strong>wyłącznie charakter edukacyjny i pomocniczy</strong>.</p>
+      <p>7.2. Treści w Aplikacji mogą nie odpowiadać aktualnej wiedzy medycznej, wytycznym klinicznym ani obowiązującym przepisom prawa i <strong>nie stanowią porady medycznej ani podstawy do podejmowania decyzji diagnostycznych lub terapeutycznych</strong>.</p>
+      <p>7.3. Aplikacja jest niezależnym projektem edukacyjnym i nie jest powiązana z Centrum Egzaminów Medycznych (CEM) ani Naczelną Izbą Lekarską (NIL), ani przez nie autoryzowana.</p>
+      <p>7.4. Postanowienia Regulaminu nie wyłączają ani nie ograniczają odpowiedzialności Wydawcy wobec konsumentów w zakresie, w jakim bezwzględnie obowiązujące przepisy prawa na to nie pozwalają.</p>
+
+      <h2 id="s8">§8 Prawa autorskie i źródła danych</h2>
+      <p>8.1. Kod źródłowy, projekt interfejsu, grafiki i oprogramowanie Aplikacji podlegają ochronie prawnoautorskiej. Użytkownik może korzystać z Aplikacji na własny użytek w celach edukacyjnych.</p>
+      <p>8.2. Baza pytań testowych, klucze odpowiedzi, ilustracje i statystyki pochodzą z publicznych zasobów:</p>
+      <ul>
+        <li><strong>Centrum Egzaminów Medycznych w Łodzi (CEM)</strong> — <a href="https://www.cem.edu.pl/pytcem/form_pytania_pes.php" target="_blank" rel="noopener">cem.edu.pl</a> (sesje 2003–2017 oraz od wiosny 2023 r. na mocy art. 16rc ust. 6 ustawy o zawodach lekarza i lekarza dentysty);</li>
+        <li><strong>Naczelna Izba Lekarska (NIL)</strong> — publicznie udostępnione archiwum arkuszy i kluczy PES 2018–2022 (<a href="https://nil.org.pl/aktualnosci/8012-sukces-samorzadu-lekarskiego-nil-udostepniapytania-z-pes" target="_blank" rel="noopener">2018–2020</a>, <a href="https://nil.org.pl/aktualnosci/8043-kolejne-pytania-z-pesudostepnione" target="_blank" rel="noopener">2021–2022</a>).</li>
+      </ul>
+      <p>8.3. Kopiowanie, rozpowszechnianie lub komercyjne wykorzystywanie elementów Aplikacji wykraczające poza dozwolony użytek lub zasady obowiązujące dla materiałów źródłowych wymaga odpowiedniej zgody uprawnionych podmiotów.</p>
+
+      <h2 id="s9">§9 Ochrona danych osobowych i prywatność</h2>
+      <p>9.1. Aplikacja <strong>nie zbiera, nie przesyła ani nie przetwarza na zewnętrznych serwerach żadnych danych osobowych</strong>, identyfikatorów urządzenia, danych o lokalizacji, analityki użycia ani raportów błędów. Nie wykorzystuje żadnych narzędzi śledzących ani reklamowych (SDK).</p>
+      <p>9.2. Wszelkie dane użytkownika (postęp nauki, odpowiedzi, zakładki, preferencje motywu i wybór egzaminu) zapisywane są <strong>wyłącznie lokalnie na urządzeniu Użytkownika</strong> i mogą być w każdej chwili usunięte poprzez wyzerowanie postępu w Aplikacji lub jej odinstalowanie.</p>
+      <p>9.3. Szczegółowe informacje zawiera <a href="./privacy.html">Polityka prywatności</a>.</p>
+
+      <h2 id="s10">§10 Zmiany Regulaminu</h2>
+      <p>10.1. Wydawca może zmienić Regulamin z następujących ważnych przyczyn:</p>
+      <ul>
+        <li>zmiana przepisów prawa albo decyzja lub orzeczenie organu dotyczące Aplikacji;</li>
+        <li>zmiana zakresu, funkcji lub sposobu działania Aplikacji (w tym dodanie lub wycofanie funkcji);</li>
+        <li>zmiana wymagań technicznych (§3) lub zasad Sklepów (Google Play, App Store);</li>
+        <li>zmiana zasad udostępniania źródeł danych publicznych (§8);</li>
+        <li>potrzeba zapewnienia bezpieczeństwa Aplikacji lub poprawy czytelności Regulaminu i usunięcia ewentualnych błędów.</li>
+      </ul>
+      <p>10.2. Zaktualizowany Regulamin publikowany jest pod adresem podanym w §1.5 wraz z nową datą aktualizacji widoczną u góry dokumentu. W przypadku istotnych zmian Aplikacja może poprosić Użytkownika o ponowną akceptację.</p>
+      <p>10.3. Jeśli Użytkownik nie akceptuje wprowadzonych zmian, może w każdej chwili zaprzestać korzystania z Aplikacji i odinstalować ją z urządzenia.</p>
+
+      <h2 id="s11">§11 Postanowienia końcowe</h2>
+      <p>11.1. Do niniejszego Regulaminu stosuje się prawo polskie. Wybór prawa nie pozbawia konsumenta ochrony wynikającej z bezwzględnie obowiązujących przepisów państwa, w którym ma miejsce zwykłego pobytu.</p>
+      <p>11.2. Ewentualne spory z udziałem konsumentów rozstrzygają sądy powszechne właściwe według przepisów ogólnych.</p>
+      <p>11.3. Jeżeli którekolwiek postanowienie Regulaminu okaże się nieważne lub nieskuteczne, pozostałe postanowienia pozostają w mocy.</p>
+      <p>11.4. Regulamin obowiązuje od dnia jego publikacji wskazanego na górze strony jako data aktualizacji.</p>
+    </article>
+
+    <footer>
+      NapkinSail · Niezależny, niekomercyjny projekt edukacyjny (Android &amp; iOS).
+    </footer>
+  </main>
+</body>
+</html>

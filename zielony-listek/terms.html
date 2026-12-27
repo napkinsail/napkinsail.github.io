@@ -1,0 +1,441 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Regulamin / Terms &amp; Conditions — Zielony Listek (Android &amp; iOS)</title>
+  <meta name="description" content="Regulamin / Terms &amp; Conditions aplikacji Zielony Listek na systemy Android i iOS/iPadOS: zasady korzystania, działanie offline, brak opłat i reklam, prawa autorskie." />
+  <link rel="icon" href="./assets/icon.png" />
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #e2e8f0;
+      --accent: #15803d;
+      --accent-soft: #dcfce7;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .wrap { max-width: 760px; margin: 0 auto; padding: 32px 20px 64px; }
+    .topbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 20px;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .nav-links { display: flex; gap: 14px; align-items: center; flex-wrap: wrap; }
+    .back { color: var(--accent); text-decoration: none; font-weight: 600; font-size: 14px; }
+    .back:hover { text-decoration: underline; }
+    .lang-btns { display: flex; gap: 6px; }
+    .lang-btn {
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      border-radius: 8px;
+      padding: 6px 11px;
+      font-weight: 700;
+      font-size: 12.5px;
+      cursor: pointer;
+    }
+    .lang-btn.active { background: var(--accent); border-color: var(--accent); color: #fff; }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px;
+    }
+    .badge {
+      display: inline-block;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-weight: 700;
+      font-size: 12px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+    h1 { margin: 0 0 6px; font-size: 26px; letter-spacing: -0.02em; line-height: 1.25; }
+    .date { color: var(--muted); font-size: 13px; margin: 0 0 14px; }
+    .lead {
+      color: var(--text);
+      font-size: 14px;
+      background: #f0fdf4;
+      border: 1px solid #bbf7d0;
+      border-radius: 12px;
+      padding: 12px 14px;
+      margin: 0 0 20px;
+    }
+    .note-lang {
+      color: var(--muted);
+      font-size: 12.5px;
+      font-style: italic;
+      margin: -10px 0 18px;
+    }
+    .toc {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin: 0 0 22px;
+      padding-bottom: 18px;
+      border-bottom: 1px solid var(--border);
+    }
+    .toc a {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--accent);
+      text-decoration: none;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 4px 10px;
+    }
+    .toc a:hover { border-color: var(--accent); }
+    h2 {
+      margin: 24px 0 8px;
+      font-size: 17px;
+      color: var(--text);
+      scroll-margin-top: 16px;
+    }
+    p, li { color: var(--muted); font-size: 14px; }
+    p { margin: 0 0 10px; }
+    ul { margin: 0 0 12px; padding-left: 20px; }
+    li { margin-bottom: 6px; }
+    a { color: var(--accent); }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 12.5px;
+      background: var(--bg);
+      padding: 1px 5px;
+      border-radius: 5px;
+      border: 1px solid var(--border);
+    }
+    footer {
+      margin-top: 24px;
+      font-size: 12.5px;
+      color: var(--muted);
+      text-align: center;
+    }
+    [data-lang] { display: none; }
+    body.lang-pl [data-lang="pl"],
+    body.lang-en [data-lang="en"],
+    body.lang-de [data-lang="de"],
+    body.lang-ua [data-lang="ua"] { display: block; }
+    @media (max-width: 540px) {
+      .card { padding: 20px; }
+      h1 { font-size: 22px; }
+    }
+  </style>
+</head>
+<body class="lang-pl">
+  <main class="wrap">
+    <div class="topbar">
+      <div class="nav-links">
+        <a class="back" href="./">&larr; Zielony Listek</a>
+        <a class="back" href="./privacy.html">Privacy / Prywatność</a>
+      </div>
+      <div class="lang-btns" role="group" aria-label="Language">
+        <button class="lang-btn active" id="btn-pl" onclick="setLang('pl')">PL</button>
+        <button class="lang-btn" id="btn-en" onclick="setLang('en')">EN</button>
+        <button class="lang-btn" id="btn-de" onclick="setLang('de')">DE</button>
+        <button class="lang-btn" id="btn-ua" onclick="setLang('ua')">UA</button>
+      </div>
+    </div>
+
+    <article class="card">
+      <!-- POLISH -->
+      <div data-lang="pl">
+        <span class="badge">Android &amp; iOS · Offline · Bez reklam i opłat</span>
+        <h1>Regulamin aplikacji Zielony Listek</h1>
+        <p class="date">Data aktualizacji: 27 grudnia 2026 r.</p>
+        <p class="lead">
+          Niniejszy Regulamin dotyczy aplikacji <strong>Zielony Listek</strong> w wersjach na systemy
+          <strong>Android</strong> oraz <strong>iOS / iPadOS</strong>. Aplikacja jest bezpłatna, działa w pełni offline,
+          nie wymaga zakładania konta, nie zawiera reklam ani subskrypcji i nie zbiera żadnych danych osobowych.
+          Zasady prywatności opisuje <a href="./privacy.html">Polityka prywatności</a>.
+        </p>
+
+        <nav class="toc" aria-label="Spis treści">
+          <a href="#pl-s1">§1 Postanowienia ogólne</a>
+          <a href="#pl-s2">§2 Usługi</a>
+          <a href="#pl-s3">§3 Wymagania techniczne</a>
+          <a href="#pl-s4">§4 Zasady korzystania</a>
+          <a href="#pl-s5">§5 Brak opłat i reklam</a>
+          <a href="#pl-s6">§6 Uwagi i reklamacje</a>
+          <a href="#pl-s7">§7 Odpowiedzialność</a>
+          <a href="#pl-s8">§8 Prawa autorskie i źródła</a>
+          <a href="#pl-s9">§9 Prywatność</a>
+          <a href="#pl-s10">§10 Zmiany Regulaminu</a>
+          <a href="#pl-s11">§11 Postanowienia końcowe</a>
+        </nav>
+
+        <h2 id="pl-s1">§1 Postanowienia ogólne</h2>
+        <p>1.1. Regulamin określa zasady korzystania z aplikacji mobilnej <strong>„Zielony Listek”</strong> (identyfikator pakietu: <code>io.github.napkinsail.zielonylistek</code>, dalej: <strong>Aplikacja</strong>) udostępnianej jednocześnie na urządzenia z systemem <strong>Android</strong> oraz <strong>iOS / iPadOS</strong>.</p>
+        <p>1.2. Aplikacja jest udostępniana jako niezależny, niekomercyjny projekt edukacyjny (pro bono) w ramach inicjatywy <strong>NapkinSail</strong> (dalej: <strong>Wydawca</strong>). Strona informacyjna projektu: <a href="https://napkinsail.github.io/zielony-listek/">napkinsail.github.io/zielony-listek</a>.</p>
+        <p>1.3. <strong>Użytkownik</strong> to każda osoba korzystająca z Aplikacji. <strong>Sklep</strong> oznacza odpowiednio platformę <strong>Google Play</strong> (prowadzoną przez Google) dla systemu Android albo <strong>App Store</strong> (prowadzoną przez Apple) dla systemu iOS / iPadOS, z których pobierana i aktualizowana jest Aplikacja.</p>
+        <p>1.4. Aplikacja nie wymaga zakładania konta ani logowania. Korzystanie z Aplikacji oraz wszystkich jej funkcji jest w pełni bezpłatne.</p>
+        <p>1.5. Regulamin jest dostępny bezpłatnie w Aplikacji (ekran pierwszego uruchomienia oraz ekran „Ustawienia i źródło”) oraz pod adresem <a href="https://napkinsail.github.io/zielony-listek/terms.html">https://napkinsail.github.io/zielony-listek/terms.html</a>, gdzie można go zapisać lub wydrukować.</p>
+
+        <h2 id="pl-s2">§2 Usługi i zakres funkcjonalności</h2>
+        <p>2.1. Wydawca udostępnia w Aplikacji nieodpłatnie i w trybie offline:</p>
+        <ul>
+          <li>oficjalną bazę pytań i multimediów (zdjęć i filmów) dla 12 kategorii prawa jazdy (AM, A1, A2, A, B1, B, C1, C, D1, D, T, PT) w językach PL, EN, DE oraz UA;</li>
+          <li>egzamin próbny odwzorowujący zasady punktacji WORD (w tym tryb ścisły WORD oraz opcjonalny wydłużony czas);</li>
+          <li>naukę w zestawach bez powtórzeń, powtórkę błędów oraz zapisane pytania (zakładki);</li>
+          <li>lokalną historię egzaminów i statystyki postępu osobno dla każdej kategorii.</li>
+        </ul>
+        <p>2.2. Korzystanie z Aplikacji rozpoczyna się z chwilą jej pobrania i zaakceptowania niniejszego Regulaminu oraz Polityki prywatności przy pierwszym uruchomieniu.</p>
+        <p>2.3. Możesz zakończyć korzystanie z Aplikacji w każdej chwili poprzez jej odinstalowanie z urządzenia.</p>
+
+        <h2 id="pl-s3">§3 Wymagania techniczne</h2>
+        <p>3.1. Do korzystania z Aplikacji potrzebujesz:</p>
+        <ul>
+          <li>telefonu lub tabletu z systemem <strong>Android</strong> albo <strong>iOS / iPadOS</strong> w wersji nie niższej niż wymagana przez aktualną wersję Aplikacji (szczegółowe wymagania systemowe podają strony Aplikacji w Google Play oraz App Store);</li>
+          <li>konta w odpowiednim Sklepie (Google Play lub App Store) wyłącznie w celu pobrania i aktualizowania Aplikacji;</li>
+          <li>odpowiedniej ilości wolnej pamięci urządzenia dla lokalnej bazy pytań, filmów, zdjęć i zapisanego postępu.</li>
+        </ul>
+        <p>3.2. <strong>Połączenie z internetem nie jest wymagane do korzystania z Aplikacji.</strong> Wszystkie pytania, zdjęcia i filmy działają lokalnie (offline), również w trybie samolotowym. Dostęp do internetu jest potrzebny jedynie do pobrania lub aktualizacji Aplikacji ze Sklepu oraz do otwarcia zewnętrznych linków (np. Regulaminu, Polityki prywatności lub strony gov.pl).</p>
+        <p>3.3. Wydawca może w kolejnych wersjach Aplikacji podnosić minimalną wymaganą wersję systemu operacyjnego i nie ma obowiązku przygotowywać aktualizacji dla starszych wersji systemów Android lub iOS / iPadOS. Na urządzeniu niespełniającym nowych wymagań już zainstalowana wersja może działać dalej offline, lecz bez nowych aktualizacji i poprawek.</p>
+        <p>3.4. Aplikacja nie utrzymuje połączeń z własnymi serwerami Wydawcy. Zalecamy aktualizowanie systemu operacyjnego i Aplikacji za pośrednictwem oficjalnego Sklepu w celu zachowania bezpieczeństwa urządzenia.</p>
+
+        <h2 id="pl-s4">§4 Zasady korzystania</h2>
+        <p>4.1. Użytkownik zobowiązuje się do korzystania z Aplikacji zgodnie z obowiązującym prawem, zasadami współżycia społecznego oraz niniejszym Regulaminem.</p>
+        <p>4.2. Zabronione jest podejmowanie działań ingerujących w integralność lub działanie Aplikacji, w tym usuwanie oznaczeń źródeł lub licencji oraz obchodzenie ograniczeń platformowych Sklepów.</p>
+        <p>4.3. Korzystając z Aplikacji na urządzeniach Android lub iOS / iPadOS, Użytkownik przestrzega również odpowiednich warunków korzystania obowiązujących w Google Play lub Apple App Store.</p>
+
+        <h2 id="pl-s5">§5 Brak opłat, subskrypcji i reklam</h2>
+        <p>5.1. Aplikacja jest w całości <strong>bezpłatna</strong>. Nie zawiera żadnych płatnych funkcji, subskrypcji, zakupów wewnątrz aplikacji (in-app purchases), okresów próbnych ani automatycznego odnawiania płatności.</p>
+        <p>5.2. Aplikacja <strong>nie wyświetla reklam</strong> (ani spersonalizowanych, ani kontekstowych).</p>
+        <p>5.3. Z uwagi na brak jakichkolwiek płatności Aplikacja nie przetwarza danych płatniczych i nie stosuje się do niej postanowień dotyczących anulowania subskrypcji ani zwrotów środków.</p>
+
+        <h2 id="pl-s6">§6 Zgłaszanie uwag i reklamacji</h2>
+        <p>6.1. Uwagi dotyczące działania Aplikacji, błędy w wyświetlaniu treści lub pytania związane z niniejszym Regulaminem można zgłaszać za pośrednictwem funkcji opinii/wsparcia na stronie Aplikacji w Sklepie Google Play lub App Store albo poprzez stronę projektu <a href="https://napkinsail.github.io/zielony-listek/">napkinsail.github.io/zielony-listek</a>.</p>
+        <p>6.2. Kwestie techniczne związane z samym działaniem Sklepu (np. pobieranie lub aktualizacja na koncie Google lub Apple) rozpatrywane są odpowiednio przez Google lub Apple zgodnie z zasadami Sklepu.</p>
+        <p>6.3. Konsument ma możliwość skorzystania z pozasądowych sposobów rozpatrywania reklamacji i dochodzenia roszczeń, m.in. za pośrednictwem miejskiego lub powiatowego rzecznika konsumentów albo wojewódzkiego inspektoratu Inspekcji Handlowej.</p>
+
+        <h2 id="pl-s7">§7 Odpowiedzialność i zastrzeżenie edukacyjne</h2>
+        <p>7.1. Aplikacja ma charakter pomocniczy i edukacyjny. Wydawca dokłada starań, aby baza pytań odpowiadała najnowszemu dostępnemu plikowi Ministerstwa Infrastruktury, jednak Aplikacja nie zastępuje kursu prawa jazdy ani aktualnych przepisów ruchu drogowego.</p>
+        <p>7.2. Zielony Listek jest niezależnym projektem edukacyjnym i nie jest oficjalną aplikacją Ministerstwa Infrastruktury, rządu RP ani Wojewódzkiego Ośrodka Ruchu Drogowego (WORD), ani nie jest z nimi powiązany.</p>
+        <p>7.3. Minister Infrastruktury nie ponosi odpowiedzialności za dalsze ponowne wykorzystywanie udostępnionych informacji sektora publicznego.</p>
+        <p>7.4. Postanowienia Regulaminu nie wyłączają ani nie ograniczają odpowiedzialności Wydawcy wobec konsumentów w zakresie, w jakim bezwzględnie obowiązujące przepisy prawa na to nie pozwalają.</p>
+
+        <h2 id="pl-s8">§8 Prawa autorskie i źródła danych</h2>
+        <p>8.1. Kod źródłowy, projekt interfejsu, grafiki i oprogramowanie Aplikacji podlegają ochronie prawnoautorskiej. Użytkownik może korzystać z Aplikacji na własny użytek w celach edukacyjnych.</p>
+        <p>8.2. Baza pytań egzaminacyjnych i multimediów pochodzi z otwartych zasobów <strong>Ministerstwa Infrastruktury</strong> (<a href="https://www.gov.pl/web/infrastruktura/prawo-jazdy" target="_blank" rel="noopener">gov.pl/web/infrastruktura/prawo-jazdy</a>) udostępnianych na licencji <strong>Creative Commons Uznanie Autorstwa 3.0 Polska (CC BY 3.0 PL)</strong>.</p>
+        <p>8.3. Kopiowanie lub rozpowszechnianie elementów aplikacji (poza materiałami objętymi licencją CC BY 3.0 PL na jej warunkach) wymaga zgody Wydawcy, chyba że pozwalają na to przepisy o dozwolonym użytku.</p>
+
+        <h2 id="pl-s9">§9 Ochrona danych osobowych i prywatność</h2>
+        <p>9.1. Aplikacja <strong>nie zbiera, nie przesyła ani nie przetwarza na zewnętrznych serwerach żadnych danych osobowych</strong>, identyfikatorów urządzenia, danych o lokalizacji, analityki użycia ani raportów błędów. Nie wykorzystuje żadnych narzędzi śledzących ani reklamowych (SDK).</p>
+        <p>9.2. Historia egzaminów, statystyki, zestawy, zakładki oraz wybrane ustawienia (język, kategoria, tryb egzaminu) zapisywane są <strong>wyłącznie lokalnie na urządzeniu Użytkownika</strong> i mogą być w każdej chwili usunięte w Ustawieniach lub przez odinstalowanie Aplikacji.</p>
+        <p>9.3. Szczegółowe informacje zawiera <a href="./privacy.html">Polityka prywatności</a>.</p>
+
+        <h2 id="pl-s10">§10 Zmiany Regulaminu</h2>
+        <p>10.1. Wydawca może zmienić Regulamin z następujących ważnych przyczyn:</p>
+        <ul>
+          <li>zmiana przepisów prawa albo decyzja lub orzeczenie organu dotyczące Aplikacji;</li>
+          <li>zmiana zakresu, funkcji lub sposobu działania Aplikacji (w tym dodanie lub wycofanie funkcji);</li>
+          <li>zmiana wymagań technicznych (§3) lub zasad Sklepów (Google Play, App Store);</li>
+          <li>zmiana zasad udostępniania źródeł danych publicznych (§8);</li>
+          <li>potrzeba zapewnienia bezpieczeństwa Aplikacji lub poprawy czytelności Regulaminu i usunięcia ewentualnych błędów.</li>
+        </ul>
+        <p>10.2. Zaktualizowany Regulamin publikowany jest pod adresem podanym w §1.5 wraz z nową datą aktualizacji widoczną u góry dokumentu. W przypadku istotnych zmian Aplikacja może poprosić Użytkownika o ponowną akceptację.</p>
+        <p>10.3. Jeśli Użytkownik nie akceptuje wprowadzonych zmian, może w każdej chwili zaprzestać korzystania z Aplikacji i odinstalować ją z urządzenia.</p>
+
+        <h2 id="pl-s11">§11 Postanowienia końcowe</h2>
+        <p>11.1. Do niniejszego Regulaminu stosuje się prawo polskie. Wybór prawa nie pozbawia konsumenta ochrony wynikającej z bezwzględnie obowiązujących przepisów państwa, w którym ma miejsce zwykłego pobytu.</p>
+        <p>11.2. Ewentualne spory z udziałem konsumentów rozstrzygają sądy powszechne właściwe według przepisów ogólnych.</p>
+        <p>11.3. Jeżeli którekolwiek postanowienie Regulaminu okaże się nieważne lub nieskuteczne, pozostałe postanowienia pozostają w mocy.</p>
+        <p>11.4. Regulamin obowiązuje od dnia jego publikacji wskazanego na górze strony jako data aktualizacji.</p>
+      </div>
+
+      <!-- ENGLISH -->
+      <div data-lang="en">
+        <span class="badge">Android &amp; iOS · Offline · No Ads or Fees</span>
+        <h1>Terms &amp; Conditions — Zielony Listek</h1>
+        <p class="date">Last updated: December 27, 2026</p>
+        <p class="lead">
+          These Terms &amp; Conditions govern the <strong>Zielony Listek</strong> mobile app for both
+          <strong>Android</strong> and <strong>iOS / iPadOS</strong>. The app is free, works 100% offline,
+          requires no account or login, contains no ads or subscriptions, and collects zero personal data.
+          See our <a href="./privacy.html">Privacy Policy</a> for privacy details.
+        </p>
+        <p class="note-lang">This translation is provided for convenience. In the event of any discrepancy, the Polish version prevails.</p>
+
+        <h2 id="en-s1">§1 General Provisions</h2>
+        <p>1.1. These Terms define the rules for using the <strong>“Zielony Listek”</strong> mobile app (package ID: <code>io.github.napkinsail.zielonylistek</code>, the <strong>App</strong>) on both <strong>Android</strong> and <strong>iOS / iPadOS</strong>.</p>
+        <p>1.2. The App is provided as an independent, non-commercial educational (pro bono) project under <strong>NapkinSail</strong> (the <strong>Publisher</strong>). Project page: <a href="https://napkinsail.github.io/zielony-listek/">napkinsail.github.io/zielony-listek</a>.</p>
+        <p>1.3. <strong>User</strong> means any person using the App. <strong>Store</strong> means <strong>Google Play</strong> (Google) on Android or the <strong>App Store</strong> (Apple) on iOS / iPadOS, where the App is downloaded and updated.</p>
+        <p>1.4. The App requires no account or login and is completely free to use.</p>
+        <p>1.5. These Terms are freely accessible inside the App (first-launch screen and Settings &amp; Source) and at <a href="https://napkinsail.github.io/zielony-listek/terms.html">https://napkinsail.github.io/zielony-listek/terms.html</a>.</p>
+
+        <h2 id="en-s2">§2 Features &amp; Services</h2>
+        <p>2.1. The Publisher provides, free of charge and offline: the official Polish driving theory question bank and media for 12 licence categories (AM, A1, A2, A, B1, B, C1, C, D1, D, T, PT) in PL, EN, DE, and UA; WORD-style mock exams (including strict mode and optional extended time); zero-repeat practice sets, mistake review, bookmarks; and local exam history and progress per category.</p>
+        <p>2.2. Use begins when you download the App and accept these Terms and the Privacy Policy on first launch. You may stop using the App at any time by uninstalling it.</p>
+
+        <h2 id="en-s3">§3 Technical Requirements</h2>
+        <p>3.1. You need an Android or iOS / iPadOS device meeting the minimum OS version listed on Google Play or the App Store, a Store account solely to download/update the App, and sufficient local storage for the bundled database, videos, photos, and progress.</p>
+        <p>3.2. <strong>No internet connection is required to use the App.</strong> All questions, photos, and videos work 100% offline, including in Airplane Mode. Internet access is only needed to download/update the App or open external web links.</p>
+        <p>3.3. Future updates may raise the minimum supported OS version. Existing installed versions can continue running offline without further updates.</p>
+
+        <h2 id="en-s4">§4 Rules of Use</h2>
+        <p>4.1. Use the App lawfully, for personal educational purposes, and in compliance with these Terms and the applicable Google Play or Apple App Store terms.</p>
+        <p>4.2. Do not tamper with the App, remove source/license attributions, or circumvent platform restrictions.</p>
+
+        <h2 id="en-s5">§5 No Fees, Subscriptions, or Ads</h2>
+        <p>5.1. The App is completely <strong>free</strong>. There are no paid tiers, subscriptions, in-app purchases, free trials, auto-renewals, or advertisements.</p>
+        <p>5.2. Because no payments exist, no payment data is processed and no subscription cancellation or refund procedures apply.</p>
+
+        <h2 id="en-s6">§6 Feedback &amp; Complaints</h2>
+        <p>6.1. Feedback or complaints about the App can be submitted via the App listing on Google Play or the App Store, or via the project page <a href="https://napkinsail.github.io/zielony-listek/">napkinsail.github.io/zielony-listek</a>. Store-level issues (downloads/updates) are handled by Google or Apple.</p>
+        <p>6.2. Consumers may use out-of-court dispute resolution mechanisms available under applicable law.</p>
+
+        <h2 id="en-s7">§7 Liability &amp; Educational Disclaimer</h2>
+        <p>7.1. The App is an auxiliary educational tool and does not replace formal driving courses or current traffic laws.</p>
+        <p>7.2. Zielony Listek is an independent project and is not affiliated with, endorsed by, or connected to the Polish Ministry of Infrastructure, Polish Government, or WORD.</p>
+        <p>7.3. The Ministry of Infrastructure bears no responsibility for further reuse of the published open data.</p>
+        <p>7.4. Nothing in these Terms limits mandatory consumer rights under applicable law.</p>
+
+        <h2 id="en-s8">§8 Copyright &amp; Data Sources</h2>
+        <p>8.1. The App’s source code, design, and interface are protected by copyright for personal educational use.</p>
+        <p>8.2. Exam questions and media are sourced from the Polish <strong>Ministry of Infrastructure</strong> (<a href="https://www.gov.pl/web/infrastruktura/prawo-jazdy" target="_blank" rel="noopener">gov.pl/web/infrastruktura/prawo-jazdy</a>) under <strong>CC BY 3.0 PL</strong>.</p>
+
+        <h2 id="en-s9">§9 Privacy</h2>
+        <p>9.1. The App collects <strong>no personal data</strong>, device identifiers, location data, analytics, or crash reports, and contains no tracking SDKs. All progress and settings are stored <strong>exclusively locally on your device</strong> and can be deleted anytime in Settings or by uninstalling the App. See our <a href="./privacy.html">Privacy Policy</a>.</p>
+
+        <h2 id="en-s10">§10 Changes to These Terms</h2>
+        <p>10.1. The Publisher may update these Terms for valid reasons (legal changes, feature updates, technical/Store requirement changes, public data source changes, security, or clarity). Updates are published at this URL with a new update date. If you disagree, you may stop using and uninstall the App.</p>
+
+        <h2 id="en-s11">§11 Final Provisions</h2>
+        <p>11.1. Polish law governs these Terms without depriving consumers of mandatory protections under the law of their country of residence. Competent courts under general rules handle disputes. If any clause is invalid, the remaining clauses remain effective.</p>
+      </div>
+
+      <!-- GERMAN -->
+      <div data-lang="de">
+        <span class="badge">Android &amp; iOS · Offline · Werbefrei &amp; kostenlos</span>
+        <h1>Nutzungsbedingungen — Zielony Listek</h1>
+        <p class="date">Zuletzt aktualisiert: 27. Dezember 2026</p>
+        <p class="lead">
+          Diese Nutzungsbedingungen gelten für die App <strong>Zielony Listek</strong> für
+          <strong>Android</strong> sowie <strong>iOS / iPadOS</strong>. Die App ist kostenlos, funktioniert vollständig
+          offline, benötigt kein Konto, enthält keine Werbung oder Abonnements und erhebt keinerlei personenbezogene Daten.
+          Details findest du in der <a href="./privacy.html">Datenschutzerklärung</a>.
+        </p>
+        <p class="note-lang">Diese Übersetzung dient der Orientierung. Bei Abweichungen gilt die polnische Fassung.</p>
+
+        <h2>§1 Allgemeine Bestimmungen</h2>
+        <p>1.1. Diese Bedingungen regeln die Nutzung der mobilen App <strong>„Zielony Listek“</strong> (<code>io.github.napkinsail.zielonylistek</code>) auf <strong>Android</strong> und <strong>iOS / iPadOS</strong>.</p>
+        <p>1.2. Die App wird als unabhängiges, nicht-kommerzielles Bildungsprojekt (pro bono) im Rahmen von <strong>NapkinSail</strong> bereitgestellt (<a href="https://napkinsail.github.io/zielony-listek/">napkinsail.github.io/zielony-listek</a>). <strong>Store</strong> bezeichnet Google Play (Android) bzw. den Apple App Store (iOS / iPadOS).</p>
+        <p>1.3. Es ist kein Konto und keine Anmeldung erforderlich. Die Bedingungen sind in der App und unter <a href="https://napkinsail.github.io/zielony-listek/terms.html">terms.html</a> frei zugänglich.</p>
+
+        <h2>§2 Funktionsumfang</h2>
+        <p>2.1. Kostenlos und offline bereitgestellt werden: der offizielle polnische Fragenkatalog samt Medien für 12 Führerscheinklassen (AM, A1, A2, A, B1, B, C1, C, D1, D, T, PT) in PL, EN, DE und UA; Prüfungssimulationen nach WORD-Regeln; Übungssets ohne Wiederholung, Fehlerwiederholung, Lesezeichen sowie lokaler Verlauf je Klasse.</p>
+        <p>2.2. Die Nutzung beginnt mit dem Download und der Zustimmung beim ersten Start und endet jederzeit durch Deinstallation der App.</p>
+
+        <h2>§3 Technische Voraussetzungen</h2>
+        <p>3.1. Erforderlich sind ein Android- oder iOS/iPadOS-Gerät gemäß den Mindestanforderungen im Store, ein Store-Konto ausschließlich für Download/Updates sowie ausreichender lokaler Speicherplatz.</p>
+        <p>3.2. <strong>Für die Nutzung ist keine Internetverbindung erforderlich.</strong> Die App funktioniert vollständig offline (auch im Flugmodus). Zukünftige Updates können höhere OS-Versionen voraussetzen.</p>
+
+        <h2>§4 Nutzungsregeln</h2>
+        <p>4.1. Die App darf nur rechtmäßig und zu privaten Bildungszwecken genutzt werden. Manipulationen, das Entfernen von Quellen-/Lizenzhinweisen sowie Verstöße gegen die Store-Bedingungen sind untersagt.</p>
+
+        <h2>§5 Keine Gebühren, Abos oder Werbung</h2>
+        <p>5.1. Die App ist vollständig <strong>kostenlos</strong> — ohne Abonnements, In-App-Käufe, Testphasen oder Werbung. Es werden keine Zahlungsdaten verarbeitet.</p>
+
+        <h2>§6 Hinweise &amp; Beschwerden</h2>
+        <p>6.1. Rückmeldungen zur App können über die jeweilige Store-Seite (Google Play / App Store) oder die Projektseite übermittelt werden. Store-bezogene Probleme bearbeiten Google bzw. Apple.</p>
+
+        <h2>§7 Haftung &amp; Bildungshinweis</h2>
+        <p>7.1. Zielony Listek ist ein unabhängiges Bildungsprojekt und steht in keiner Verbindung zum polnischen Infrastrukturministerium, der Regierung oder WORD. Die App ersetzt weder Fahrschulunterricht noch geltende Verkehrsgesetze. Zwingende Verbraucherrechte bleiben unberührt.</p>
+
+        <h2>§8 Urheberrecht &amp; Datenquellen</h2>
+        <p>8.1. Code, Design und Oberfläche der App sind urheberrechtlich geschützt. Prüfungsfragen und Medien stammen vom polnischen <strong>Infrastrukturministerium</strong> (<a href="https://www.gov.pl/web/infrastruktura/prawo-jazdy" target="_blank" rel="noopener">gov.pl/web/infrastruktura/prawo-jazdy</a>) unter der Lizenz <strong>CC BY 3.0 PL</strong>.</p>
+
+        <h2>§9 Datenschutz</h2>
+        <p>9.1. Die App erhebt <strong>keinerlei personenbezogene Daten</strong>, Analysen oder Tracking-Daten. Alle Fortschritte werden ausschließlich lokal auf deinem Gerät gespeichert und können jederzeit in den Einstellungen oder durch Deinstallation gelöscht werden. Siehe <a href="./privacy.html">Datenschutzerklärung</a>.</p>
+
+        <h2>§10 Änderungen</h2>
+        <p>10.1. Diese Bedingungen können aus wichtigem Grund (Rechts-, Funktions-, Store-, Quellen- oder Sicherheitsänderungen) aktualisiert werden. Wenn du Änderungen nicht akzeptierst, kannst du die App deinstallieren.</p>
+
+        <h2>§11 Schlussbestimmungen</h2>
+        <p>11.1. Es gilt polnisches Recht, unbeschadet zwingender Verbraucherschutzvorschriften deines Wohnsitzstaates. Bei Unwirksamkeit einzelner Bestimmungen bleiben die übrigen wirksam.</p>
+      </div>
+
+      <!-- UKRAINIAN -->
+      <div data-lang="ua">
+        <span class="badge">Android та iOS · Офлайн · Без реклами та оплат</span>
+        <h1>Умови використання — Zielony Listek</h1>
+        <p class="date">Дата оновлення: 27 грудня 2026 р.</p>
+        <p class="lead">
+          Ці Умови використання стосуються застосунку <strong>Zielony Listek</strong> для систем
+          <strong>Android</strong> та <strong>iOS / iPadOS</strong>. Застосунок є безкоштовним, працює повністю офлайн,
+          не потребує реєстрації чи входу, не містить реклами або підписок і не збирає жодних персональних даних.
+          Деталі — у <a href="./privacy.html">Політиці конфіденційності</a>.
+        </p>
+        <p class="note-lang">Цей переклад надано для зручності. У разі розбіжностей переважну силу має польська версія.</p>
+
+        <h2>§1 Загальні положення</h2>
+        <p>1.1. Ці Умови визначають правила користування мобільним застосунком <strong>«Zielony Listek»</strong> (<code>io.github.napkinsail.zielonylistek</code>) на <strong>Android</strong> та <strong>iOS / iPadOS</strong>.</p>
+        <p>1.2. Застосунок надається як незалежний некомерційний освітній проєкт (pro bono) у межах ініціативи <strong>NapkinSail</strong> (<a href="https://napkinsail.github.io/zielony-listek/">napkinsail.github.io/zielony-listek</a>). <strong>Магазин</strong> означає Google Play (Android) або App Store (iOS / iPadOS).</p>
+        <p>1.3. Створення акаунта чи вхід у систему не потрібні. Умови доступні безкоштовно в застосунку та за адресою <a href="https://napkinsail.github.io/zielony-listek/terms.html">terms.html</a>.</p>
+
+        <h2>§2 Функціональність</h2>
+        <p>2.1. Безкоштовно та офлайн доступні: офіційна база запитань і медіа для 12 категорій прав (AM, A1, A2, A, B1, B, C1, C, D1, D, T, PT) мовами PL, EN, DE та UA; пробні іспити за правилами WORD; навчальні набори без повторень, повторення помилок, закладки та локальна історія іспитів для кожної категорії.</p>
+        <p>2.2. Користування починається після завантаження та прийняття цих Умов при першому запуску і може бути припинено в будь-який момент шляхом видалення застосунку.</p>
+
+        <h2>§3 Технічні вимоги</h2>
+        <p>3.1. Потрібен пристрій Android або iOS/iPadOS з версією ОС не нижче зазначеної в Магазині, акаунт Магазину лише для завантаження/оновлення та достатній обсяг пам’яті на пристрої.</p>
+        <p>3.2. <strong>Інтернет не потрібен для роботи застосунку.</strong> Усі матеріали працюють на 100% офлайн (включно з режимом польоту). Майбутні оновлення можуть підвищувати мінімальну версію ОС.</p>
+
+        <h2>§4 Правила користування</h2>
+        <p>4.1. Застосунок слід використовувати законно, для особистих освітніх цілей і з дотриманням правил Google Play / Apple App Store. Заборонено втручатися в роботу застосунку або видаляти зазначення джерел і ліцензій.</p>
+
+        <h2>§5 Відсутність оплат, підписок і реклами</h2>
+        <p>5.1. Застосунок є повністю <strong>безкоштовним</strong> — без підписок, платних функцій, внутрішніх покупок, пробних періодів та реклами. Платіжні дані не обробляються.</p>
+
+        <h2>§6 Зауваження та скарги</h2>
+        <p>6.1. Відгуки та скарги щодо роботи застосунку можна надсилати через сторінку застосунку в Google Play / App Store або сторінку проєкту. Технічні питання самого Магазину розглядають Google або Apple.</p>
+
+        <h2>§7 Відповідальність та освітнє застереження</h2>
+        <p>7.1. Zielony Listek є незалежним освітнім проєктом і не пов’язаний із Міністерством інфраструктури Польщі, урядом РП чи WORD. Застосунок не замінює навчання в автошколі чи чинних правил дорожнього руху. Обов’язкові права споживачів не обмежуються.</p>
+
+        <h2>§8 Авторські права та джерела даних</h2>
+        <p>8.1. Код, дизайн та інтерфейс застосунку захищені авторським правом. Запитання та медіафайли взято з відкритих матеріалів <strong>Міністерства інфраструктури Польщі</strong> (<a href="https://www.gov.pl/web/infrastruktura/prawo-jazdy" target="_blank" rel="noopener">gov.pl/web/infrastruktura/prawo-jazdy</a>) за ліцензією <strong>CC BY 3.0 PL</strong>.</p>
+
+        <h2>§9 Конфіденційність</h2>
+        <p>9.1. Застосунок <strong>не збирає жодних персональних даних</strong>, аналітики або телеметрії. Увесь прогрес зберігається виключно локально на вашому пристрої та може бути видалений у Налаштуваннях або шляхом видалення застосунку. Див. <a href="./privacy.html">Політику конфіденційності</a>.</p>
+
+        <h2>§10 Зміни Умов</h2>
+        <p>10.1. Видавець може оновлювати ці Умови з поважних причин (зміни законодавства, функцій, правил Магазинів, джерел даних або безпеки). Якщо ви не згодні зі змінами, можете видалити застосунок.</p>
+
+        <h2>§11 Прикінцеві положення</h2>
+        <p>11.1. До цих Умов застосовується польське право без позбавлення споживачів обов’язкового захисту, передбаченого правом країни їх проживання. Недійсність окремого пункту не впливає на чинність решти.</p>
+      </div>
+    </article>
+
+    <footer>
+      NapkinSail · Niezależny projekt edukacyjny / Independent educational project (Android &amp; iOS).
+    </footer>
+  </main>
+
+  <script>
+    function setLang(l) {
+      const supported = ["pl", "en", "de", "ua"];
+      const next = supported.includes(l) ? l : "pl";
+      document.documentElement.lang = next === "ua" ? "uk" : next;
+      document.body.className = "lang-" + next;
+      supported.forEach(function (code) {
+        document.getElementById("btn-" + code).classList.toggle("active", code === next);
+      });
+    }
+  </script>
+</body>
+</html>
