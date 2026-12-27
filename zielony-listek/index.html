@@ -112,18 +112,22 @@
       margin-bottom: 12px;
     }
     a { color: var(--accent); }
-    [data-lang="en"] { display: none; }
-    body.lang-en [data-lang="pl"] { display: none; }
-    body.lang-en [data-lang="en"] { display: block; }
+    [data-lang] { display: none; }
+    body.lang-pl [data-lang="pl"],
+    body.lang-en [data-lang="en"],
+    body.lang-de [data-lang="de"],
+    body.lang-ua [data-lang="ua"] { display: block; }
   </style>
 </head>
-<body>
+<body class="lang-pl">
   <main class="wrap">
     <div class="topbar">
       <a class="back" href="../">&larr; NapkinSail</a>
-      <div class="lang-btns">
+      <div class="lang-btns" role="group" aria-label="Language">
         <button class="lang-btn active" id="btn-pl" onclick="setLang('pl')">PL</button>
         <button class="lang-btn" id="btn-en" onclick="setLang('en')">EN</button>
+        <button class="lang-btn" id="btn-de" onclick="setLang('de')">DE</button>
+        <button class="lang-btn" id="btn-ua" onclick="setLang('ua')">UA</button>
       </div>
     </div>
 
@@ -147,6 +151,18 @@
           <div class="benefits"><strong>No ads</strong><strong>No account required</strong></div>
           <a href="#ekrany">Explore the app ↓</a>
         </div>
+        <div data-lang="de">
+          <h1>Polnische Führerscheintheorie offline</h1>
+          <p>Lerne mit Übungssets und löse Prüfungssimulationen auf Zeit. Alle Fragen, Fotos und Videos für 12 Führerscheinklassen funktionieren offline.</p>
+          <div class="benefits"><strong>Werbefrei</strong><strong>Ohne Konto</strong></div>
+          <a href="#ekrany">App ansehen ↓</a>
+        </div>
+        <div data-lang="ua">
+          <h1>Теорія водіння (PL) офлайн</h1>
+          <p>Тренуйтеся в наборах і складайте пробні іспити на час. Усі запитання, фото та відео для 12 категорій працюють без інтернету.</p>
+          <div class="benefits"><strong>Без реклами</strong><strong>Без акаунта</strong></div>
+          <a href="#ekrany">Переглянути екрани ↓</a>
+        </div>
       </div>
       <img class="preview" src="./assets/egzamin.webp" alt="Egzamin próbny" width="780" style="height:auto">
     </section>
@@ -155,16 +171,22 @@
       <section class="card">
         <div data-lang="pl"><h2>Nauka i ćwiczenia</h2><p>Po każdej odpowiedzi od razu poznasz wynik. Zapisuj trudne pytania i wracaj do błędów. W kategorii B czeka na Ciebie 67 zestawów.</p></div>
         <div data-lang="en"><h2>Practice sets</h2><p>Get immediate feedback on each answer. Bookmark tricky questions and review your mistakes. Category B includes 67 sets.</p></div>
+        <div data-lang="de"><h2>Lernen &amp; Üben</h2><p>Erhalte sofortiges Feedback zu jeder Antwort. Speichere schwierige Fragen und wiederhole deine Fehler. Klasse B umfasst 67 Sets.</p></div>
+        <div data-lang="ua"><h2>Навчання та практика</h2><p>Після кожної відповіді ви одразу бачите результат. Зберігайте складні запитання та повторюйте помилки. У категорії B є 67 наборів.</p></div>
       </section>
       <section class="card">
         <div data-lang="pl"><h2>Egzamin próbny</h2><p>Rozwiąż 32 pytania w 25 minut. Do zaliczenia potrzebujesz 68 z 74 punktów. Po próbie sprawdź odpowiedzi i porównaj wyniki w historii.</p></div>
         <div data-lang="en"><h2>Mock exams</h2><p>Answer 32 questions in 25 minutes. You need 68 out of 74 points to pass. Review your answers and compare results in your exam history.</p></div>
+        <div data-lang="de"><h2>Prüfungssimulation</h2><p>Beantworte 32 Fragen in 25 Minuten. Zum Bestehen brauchst du 68 von 74 Punkten. Prüfe danach deine Antworten und vergleiche Ergebnisse im Verlauf.</p></div>
+        <div data-lang="ua"><h2>Пробний іспит</h2><p>Дайте відповідь на 32 запитання за 25 хвилин. Для складання потрібно 68 із 74 балів. Перевіряйте відповіді та порівнюйте результати в історії.</p></div>
       </section>
     </div>
 
     <section class="card" id="ekrany">
       <h2 data-lang="pl">Zobacz, jak działa aplikacja</h2>
       <h2 data-lang="en">Explore the app</h2>
+      <h2 data-lang="de">App-Einblicke</h2>
+      <h2 data-lang="ua">Екрани застосунку</h2>
       <div class="gallery">
         <a href="./assets/01_start.png"><img width="1080" height="1920" loading="lazy" src="./assets/01_start.png" alt="Ekran główny"></a>
         <a href="./assets/02_kategorie.png"><img width="1080" height="1920" loading="lazy" src="./assets/02_kategorie.png" alt="Wybór kategorii"></a>
@@ -175,6 +197,8 @@
       </div>
       <p data-lang="pl"><a href="./assets/zielony_listek_features.gif">Obejrzyj pokaz ekranów (GIF)</a></p>
       <p data-lang="en"><a href="./assets/zielony_listek_features.gif">Watch the screen tour (GIF)</a></p>
+      <p data-lang="de"><a href="./assets/zielony_listek_features.gif">Bildschirm-Tour ansehen (GIF)</a></p>
+      <p data-lang="ua"><a href="./assets/zielony_listek_features.gif">Переглянути огляд екранів (GIF)</a></p>
     </section>
 
     <!-- POLISH -->
@@ -264,19 +288,114 @@
         </p>
       </section>
     </div>
+
+    <!-- GERMAN -->
+    <div data-lang="de">
+      <section class="card">
+        <h2>Häufig gestellte Fragen (FAQ)</h2>
+
+        <h3>Welche Führerscheinklassen werden unterstützt?</h3>
+        <p>Alle 12 offiziellen polnischen Führerscheinklassen sind enthalten: <strong>B, B1, AM, A1, A2, A, C1, C, D1, D, T und PT</strong> (insgesamt 3 518 Fragen). Beim ersten Start wählst du deine Klasse aus und kannst sie später jederzeit auf dem Startbildschirm oder in den Einstellungen wechseln.</p>
+
+        <h3>Benötigt die App eine Internetverbindung?</h3>
+        <p>Nein. Alle offiziellen Fragen, Fotos und Fahrvideos sind direkt in der App enthalten und funktionieren zu 100 % offline — auch im Flugmodus.</p>
+
+        <h3>Wie wird die Prüfungssimulation bewertet?</h3>
+        <p>Sie folgt den offiziellen WORD-Regeln für deine gewählte Klasse: 20 Grundfragen (10×3 Pkt., 6×2 Pkt., 4×1 Pkt.) + 12 Fachfragen (6×3 Pkt., 4×2 Pkt., 2×1 Pkt.), 25 Minuten Zeitlimit, bestanden ab 68 von 74 Punkten.</p>
+
+        <h3>Wie wechsle ich die Sprache oder setze den Fortschritt zurück?</h3>
+        <p>Fortschritt, Übungssets, Lesezeichen und Prüfungsverlauf werden getrennt je Klasse gespeichert. Unter <strong>Einstellungen &amp; Quelle</strong> kannst du die Klasse wechseln, zwischen PL, EN, DE und UA umschalten, den strikten WORD-Modus steuern oder den Fortschritt für die aktive Klasse (oder alle Klassen) zurücksetzen.</p>
+      </section>
+
+      <section class="card">
+        <h2>Offizielle Datenquelle &amp; rechtlicher Hinweis</h2>
+        <div class="notice">
+          Zielony Listek ist eine unabhängige Bildungs-App. Sie steht in keiner Verbindung zum polnischen Infrastrukturministerium, der polnischen Regierung oder WORD und ist nicht von diesen autorisiert.
+        </div>
+        <p>
+          Die Prüfungsfragen und Medien stammen aus dem offenen Datensatz des polnischen
+          <strong>Infrastrukturministeriums</strong> unter
+          <a href="https://www.gov.pl/web/infrastruktura/prawo-jazdy" target="_blank" rel="noopener">gov.pl/web/infrastruktura/prawo-jazdy</a>
+          unter der Lizenz <strong>Creative Commons Attribution 3.0 Poland (CC BY 3.0 PL)</strong>.
+          Das Ministerium übernimmt keine Verantwortung für die weitere Weiterverwendung.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>Support &amp; Datenschutz</h2>
+        <p>
+          Dies ist ein kostenloses, nicht-kommerzielles Bildungsprojekt (pro bono); individueller technischer Support wird nicht angeboten. Aktualisierungen des Fragenkatalogs erscheinen als kostenlose App-Updates im App Store und bei Google Play.
+        </p>
+        <p>
+          <a href="./privacy.html">Datenschutzerklärung (Keine Datenerhebung) &rarr;</a><br />
+          <a href="./terms.html">Nutzungsbedingungen (Android &amp; iOS) &rarr;</a>
+        </p>
+      </section>
+    </div>
+
+    <!-- UKRAINIAN -->
+    <div data-lang="ua">
+      <section class="card">
+        <h2>Часті запитання (FAQ)</h2>
+
+        <h3>Які категорії водійських прав підтримуються?</h3>
+        <p>Застосунок містить повну офіційну базу всіх 12 категорій: <strong>B, B1, AM, A1, A2, A, C1, C, D1, D, T та PT</strong> (загалом 3 518 запитань). Під час першого запуску ви обираєте свою категорію, а потім можете змінити її будь-коли на головному екрані або в Налаштуваннях.</p>
+
+        <h3>Чи потрібен інтернет для роботи застосунку?</h3>
+        <p>Ні. Усі офіційні запитання, фото та відеофайли вбудовані безпосередньо в застосунок і працюють на 100% офлайн, зокрема в режимі польоту.</p>
+
+        <h3>Як оцінюється пробний іспит?</h3>
+        <p>Іспит відтворює правила державного іспиту WORD для обраної категорії: 20 базових запитань (10×3 бал., 6×2 бал., 4×1 бал.) + 12 спеціалізованих (6×3 бал., 4×2 бал., 2×1 бал.), час 25 хвилин, прохідний бал 68 із 74.</p>
+
+        <h3>Як змінити мову, категорію або скинути прогрес?</h3>
+        <p>Прогрес навчання, набори, закладки та історія іспитів зберігаються окремо для кожної категорії. У розділі <strong>Налаштування та джерело</strong> можна змінити категорію, мову (PL, EN, DE, UA), суворий режим WORD або скинути прогрес для вибраної категорії чи для всіх одразу.</p>
+      </section>
+
+      <section class="card">
+        <h2>Джерело даних і правове застереження</h2>
+        <div class="notice">
+          Zielony Listek є незалежним освітнім застосунком. Він не є офіційним застосунком Міністерства інфраструктури, уряду Польщі чи WORD.
+        </div>
+        <p>
+          Запитання та медіафайли взято з відкритої бази даних
+          <strong>Міністерства інфраструктури Польщі</strong> на сторінці
+          <a href="https://www.gov.pl/web/infrastruktura/prawo-jazdy" target="_blank" rel="noopener">gov.pl/web/infrastruktura/prawo-jazdy</a>
+          за ліцензією <strong>Creative Commons Attribution 3.0 Poland (CC BY 3.0 PL)</strong>.
+          Міністерство не несе відповідальності за подальше повторне використання інформації.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>Підтримка та конфіденційність</h2>
+        <p>
+          Це безкоштовний некомерційний освітній проєкт (pro bono) — індивідуальна технічна підтримка не надається. Оновлення бази запитань публікуються як безкоштовні оновлення застосунку в App Store та Google Play.
+        </p>
+        <p>
+          <a href="./privacy.html">Політика конфіденційності (Без збору даних) &rarr;</a><br />
+          <a href="./terms.html">Умови використання (Android та iOS) &rarr;</a>
+        </p>
+      </section>
+    </div>
   </main>
 
   <script>
     function setLang(l) {
-      document.documentElement.lang = l;
-      const english = ['Timed mock exam', 'Home screen', 'Licence categories', 'Practice sets', 'Timed mock exam', 'Review a bookmarked question', 'Language settings'];
+      const supported = ["pl", "en", "de", "ua"];
+      const next = supported.includes(l) ? l : "pl";
+      document.documentElement.lang = next === "ua" ? "uk" : next;
+      const alts = {
+        en: ['Timed mock exam', 'Home screen', 'Licence categories', 'Practice sets', 'Timed mock exam', 'Review a bookmarked question', 'Language settings'],
+        de: ['Prüfungssimulation', 'Startbildschirm', 'Führerscheinklassen', 'Übungssets', 'Prüfungssimulation', 'Gespeicherte Frage wiederholen', 'Spracheinstellungen'],
+        ua: ['Пробний іспит', 'Головний екран', 'Категорії прав', 'Набори запитань', 'Пробний іспит', 'Повторення збереженого запитання', 'Налаштування мови']
+      };
       document.querySelectorAll('.preview, .gallery img').forEach((img, i) => {
         img.dataset.pl ||= img.alt;
-        img.alt = l === 'en' ? english[i] : img.dataset.pl;
+        img.alt = (alts[next] && alts[next][i]) || img.dataset.pl;
       });
-      document.body.classList.toggle("lang-en", l === "en");
-      document.getElementById("btn-pl").classList.toggle("active", l === "pl");
-      document.getElementById("btn-en").classList.toggle("active", l === "en");
+      document.body.className = "lang-" + next;
+      supported.forEach(function (code) {
+        document.getElementById("btn-" + code).classList.toggle("active", code === next);
+      });
     }
   </script>
 </body>

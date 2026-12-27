@@ -48,21 +48,25 @@
     p, li { color: var(--muted); font-size: 14px; }
     ul { padding-left: 20px; }
     a { color: var(--accent); }
-    [data-lang="en"] { display: none; }
-    body.lang-en [data-lang="pl"] { display: none; }
-    body.lang-en [data-lang="en"] { display: block; }
+    [data-lang] { display: none; }
+    body.lang-pl [data-lang="pl"],
+    body.lang-en [data-lang="en"],
+    body.lang-de [data-lang="de"],
+    body.lang-ua [data-lang="ua"] { display: block; }
   </style>
 </head>
-<body>
+<body class="lang-pl">
   <main class="wrap">
     <div class="topbar">
       <div style="display:flex;gap:14px;align-items:center">
         <a class="back" href="./">&larr; Zielony Listek</a>
         <a class="back" href="./terms.html">Regulamin / Terms</a>
       </div>
-      <div class="lang-btns">
+      <div class="lang-btns" role="group" aria-label="Language">
         <button class="lang-btn active" id="btn-pl" onclick="setLang('pl')">PL</button>
         <button class="lang-btn" id="btn-en" onclick="setLang('en')">EN</button>
+        <button class="lang-btn" id="btn-de" onclick="setLang('de')">DE</button>
+        <button class="lang-btn" id="btn-ua" onclick="setLang('ua')">UA</button>
       </div>
     </div>
 
@@ -112,14 +116,64 @@
         <h2>3. Policy Updates</h2>
         <p>Any future changes to this privacy policy will be posted on this page with an updated date. Rules for using the app (Android &amp; iOS) are set out in the <a href="./terms.html">Terms &amp; Conditions</a>.</p>
       </div>
+
+      <div data-lang="de">
+        <h1>Datenschutzerklärung — Zielony Listek</h1>
+        <p class="date">Zuletzt aktualisiert: Dezember 2026</p>
+
+        <h2>1. Welche Daten wir erheben</h2>
+        <p><strong>Keine.</strong> <strong>Zielony Listek</strong> erhebt, überträgt, speichert extern oder teilt keinerlei personenbezogene Daten, Gerätekennungen, Standortdaten, Nutzungsanalysen oder Fehlerberichte.</p>
+        <ul>
+          <li>Die App enthält <strong>keine Werbung</strong> und <strong>keine Analyse- oder Tracking-SDKs</strong>.</li>
+          <li>Die App erfordert <strong>kein Konto</strong>, keine Anmeldung und keine Internetverbindung.</li>
+          <li>Prüfungsverlauf, Statistiken, Übungssets und Lesezeichen je Führerscheinklasse werden <strong>ausschließlich lokal auf deinem Gerät</strong> gespeichert und können jederzeit in den Einstellungen (pro Klasse oder für alle) oder durch Deinstallation der App dauerhaft gelöscht werden.</li>
+        </ul>
+
+        <h2>2. Öffentliche Datenquelle &amp; Unabhängigkeit</h2>
+        <p>
+          Prüfungsfragen und Medien stammen aus dem offenen Datensatz des polnischen Infrastrukturministeriums
+          (<a href="https://www.gov.pl/web/infrastruktura/prawo-jazdy" target="_blank" rel="noopener">gov.pl/web/infrastruktura/prawo-jazdy</a>)
+          unter der Lizenz CC BY 3.0 PL. Dies ist ein unabhängiges Bildungsprojekt (pro bono) und steht in keiner Verbindung zum polnischen Staat, dem Infrastrukturministerium oder WORD.
+        </p>
+
+        <h2>3. Änderungen der Datenschutzerklärung</h2>
+        <p>Aktualisierungen dieser Datenschutzerklärung werden auf dieser Seite mit neuem Datum veröffentlicht. Die Nutzungsregeln (Android &amp; iOS) findest du in den <a href="./terms.html">Nutzungsbedingungen</a>.</p>
+      </div>
+
+      <div data-lang="ua">
+        <h1>Політика конфіденційності — Zielony Listek</h1>
+        <p class="date">Останнє оновлення: грудень 2026</p>
+
+        <h2>1. Які дані ми збираємо</h2>
+        <p><strong>Жодних.</strong> Застосунок <strong>Zielony Listek</strong> не збирає, не передає, не зберігає на зовнішніх серверах і не передає третім особам жодних персональних даних, ідентифікаторів пристрою, даних про місцезнаходження, аналітики використання чи звітів про помилки.</p>
+        <ul>
+          <li>У застосунку <strong>немає реклами</strong> та <strong>жодних інструментів аналітики або відстеження (SDK)</strong>.</li>
+          <li>Застосунок <strong>не потребує акаунта</strong>, входу в систему або підключення до інтернету.</li>
+          <li>Історія іспитів, статистика відповідей, набори та закладки для кожної категорії зберігаються <strong>виключно локально на вашому пристрої</strong> і можуть бути в будь-який момент остаточно видалені в Налаштуваннях (для окремої категорії або всіх одразу) або шляхом видалення застосунку.</li>
+        </ul>
+
+        <h2>2. Джерело відкритих даних та незалежність</h2>
+        <p>
+          Запитання та медіафайли взято з відкритих ресурсів Міністерства інфраструктури Польщі
+          (<a href="https://www.gov.pl/web/infrastruktura/prawo-jazdy" target="_blank" rel="noopener">gov.pl/web/infrastruktura/prawo-jazdy</a>)
+          за ліцензією CC BY 3.0 PL. Це незалежний освітній проєкт pro bono, який не пов’язаний із державною адміністрацією Польщі чи WORD.
+        </p>
+
+        <h2>3. Зміни політики конфіденційності</h2>
+        <p>Будь-які оновлення цієї політики публікуватимуться на цій сторінці з новою датою оновлення. Правила користування застосунком (Android та iOS) викладені в <a href="./terms.html">Умовах використання</a>.</p>
+      </div>
     </article>
   </main>
 
   <script>
     function setLang(l) {
-      document.body.classList.toggle("lang-en", l === "en");
-      document.getElementById("btn-pl").classList.toggle("active", l === "pl");
-      document.getElementById("btn-en").classList.toggle("active", l === "en");
+      const supported = ["pl", "en", "de", "ua"];
+      const next = supported.includes(l) ? l : "pl";
+      document.documentElement.lang = next === "ua" ? "uk" : next;
+      document.body.className = "lang-" + next;
+      supported.forEach(function (code) {
+        document.getElementById("btn-" + code).classList.toggle("active", code === next);
+      });
     }
   </script>
 </body>
