@@ -13,7 +13,7 @@ Przy zmianie bazy sprawdź liczby w opisach, na stronie i na grafikach. Tabela p
 | [ios/name.txt](ios/name.txt) | 27 | 30 |
 | [ios/subtitle.txt](ios/subtitle.txt) | 29 | 30 |
 | [ios/keywords.txt](ios/keywords.txt) | 93 | 100 |
-| [ios/promotional_text.txt](ios/promotional_text.txt) | 158 | 170 |
+| [ios/promotional_text.txt](ios/promotional_text.txt) | 159 | 170 |
 | [ios/description.txt](ios/description.txt) | 2310 | 4000 |
 | [ios/support_url.txt](ios/support_url.txt) | 44 | URL |
 | [ios/privacy_url.txt](ios/privacy_url.txt) | 56 | URL |
