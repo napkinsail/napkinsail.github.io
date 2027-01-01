@@ -10,10 +10,13 @@
   <link rel="icon" href="./assets/icon.png">
   <meta property="og:image" content="https://napkinsail.github.io/zielony-listek/assets/android/feature_graphic_1024x500.png">
   <style>
-    .gallery { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:12px; margin-bottom:12px; }
+    .gallery { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:12px; margin-bottom:12px; }
     .gallery img { display:block; width:100%; height:auto; border-radius:12px; }
     .gallery a:focus-visible { outline:3px solid var(--accent); }
-    @media(max-width:760px){.gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}}
+    @media (max-width: 600px) {
+      .gallery { grid-template-columns:repeat(2,minmax(0,1fr)); gap:8px; }
+      .gallery a:last-child:nth-child(odd) { grid-column:1 / -1; width:calc(50% - 4px); justify-self:center; }
+    }
 
     :root {
       --bg: #f8fafc;
@@ -228,6 +231,10 @@
           data-alt-en="Review a bookmarked question"
           data-alt-de="Gespeicherte Frage wiederholen"
           data-alt-ua="Повторення збереженого запитання"></a>
+        <a href="./assets/09_kopiowanie.png"><img width="540" height="960" loading="lazy" src="./assets/gallery/09_kopiowanie.webp" alt="Zielony haczyk potwierdza skopiowanie treści, numeru i kategorii pytania"
+          data-alt-en="A green check mark confirms that the question text, number and licence category were copied"
+          data-alt-de="Ein grünes Häkchen bestätigt, dass Fragetext, Nummer und Führerscheinklasse kopiert wurden"
+          data-alt-ua="Зелена позначка підтверджує копіювання тексту запитання, його номера та категорії"></a>
         <a href="./assets/02_kategorie.png"><img width="540" height="960" loading="lazy" src="./assets/gallery/02_kategorie.webp" alt="Zmiana kategorii prawa jazdy"
           data-alt-en="Switch licence categories"
           data-alt-de="Führerscheinklasse wechseln"

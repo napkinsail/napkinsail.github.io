@@ -25,14 +25,14 @@ Przy zmianie bazy sprawdź liczby w opisach, na stronie i na grafikach. Tabela p
 
 | Katalog | Zawartość |
 | --- | --- |
-| [assets](../assets/) | Ikona 512 × 512, osiem grafik telefonu 1080 × 1920, [pokaz GIF](../assets/zielony_listek_features.gif) i miniatury galerii w katalogu `gallery` |
-| [android](../assets/android/) | Grafika 1024 × 500 oraz po sześć grafik na duże i składane ekrany |
-| [ios-iphone](../assets/ios-iphone/) | Osiem grafik 1206 × 2622 i [pokaz MOV](../assets/ios-iphone/zielony_listek_preview_886x1920.mov) |
-| [ios-ipad](../assets/ios-ipad/) | Osiem grafik 2064 × 2752 i [pokaz MOV](../assets/ios-ipad/zielony_listek_preview_1200x1600.mov) |
-| [ios-iphone-duo](../assets/ios-iphone-duo/) | Osiem grafik z parami ekranów 2007 × 2853 |
+| [assets](../assets/) | Ikona 512 × 512, dziewięć grafik telefonu 1080 × 1920, [pokaz GIF](../assets/zielony_listek_features.gif) i miniatury galerii w katalogu `gallery` |
+| [android](../assets/android/) | Grafika 1024 × 500 oraz po siedem grafik na duże i składane ekrany |
+| [ios-iphone](../assets/ios-iphone/) | Dziewięć grafik 1206 × 2622 i [pokaz MOV](../assets/ios-iphone/zielony_listek_preview_886x1920.mov) |
+| [ios-ipad](../assets/ios-ipad/) | Dziewięć grafik 2064 × 2752 i [pokaz MOV](../assets/ios-ipad/zielony_listek_preview_1200x1600.mov) |
+| [ios-iphone-duo](../assets/ios-iphone-duo/) | Dziewięć grafik z parami ekranów 2007 × 2853 |
 | [ios-marketing](../assets/ios-marketing/) | Grafika nagłówka i grafika do wyników wyszukiwania |
 
-Galeria i 24-sekundowe pokazy przedstawiają kolejno ekran główny, egzamin, katalog znaków, opis znaku A-8, wyniki zestawów, powtórkę zapisanego pytania, zmianę kategorii oraz wybór języka.
+Galeria i 27-sekundowe pokazy przedstawiają kolejno ekran główny, egzamin, katalog znaków, opis znaku A-8, wyniki zestawów, powtórkę zapisanego pytania, [kopiowanie pytania](../assets/09_kopiowanie.png), zmianę kategorii oraz wybór języka.
 
 Zrzuty pochodzą z wersji webowej aplikacji w rozmiarach telefonu i tabletu. Wyniki nauki są przykładowe. Przed przesłaniem do sklepów porównaj ekrany z wersjami natywnymi. Pliki MOV to pokazy slajdów do podglądu. Do App Store przygotuj nagrania z urządzeń.
 
