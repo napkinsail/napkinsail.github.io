@@ -1,24 +1,27 @@
-Ucz się do egzaminu teoretycznego na prawo jazdy i rozwiązuj egzaminy próbne offline. Bez reklam. Bez zakładania konta.
+Przygotuj się do egzaminu teoretycznego na prawo jazdy. Rozwiązuj testy, sprawdzaj znaczenie znaków i wracaj do pytań, które sprawiły Ci trudność. Po instalacji wszystkie pytania, zdjęcia, filmy i znaki działają offline. Bez reklam i bez zakładania konta.
 
-Po zainstalowaniu aplikacji masz pod ręką wszystkie pytania, zdjęcia i filmy. Nawet w trybie samolotowym możesz przećwiczyć kilka pytań albo rozwiązać cały egzamin na czas.
+380 znaków i sygnałów drogowych
+• Wybierz kategorię lub otwórz filtr „Zmiany 2026”, żeby zobaczyć nowe i zmienione znaki.
+• Dotknij znaku, aby zobaczyć go w powiększeniu, przeczytać opis i sprawdzić podstawę prawną. Opis wraz z odniesieniem do przepisów możesz skopiować.
 
-Wybierz swoją kategorię
-W aplikacji znajdziesz 3 518 pytań z 12 kategorii – A, A1, A2, AM, B, B1, C, C1, D, D1, T i PT. Pytania mogą należeć do kilku kategorii. Dla kategorii B masz do dyspozycji 2 135 pytań w 67 zestawach. Możesz zmienić kategorię i wrócić do wcześniejszych wyników.
+3 518 pytań w 12 kategoriach
+Wybierz A, A1, A2, AM, B, B1, C, C1, D, D1, T lub PT. Niektóre pytania należą do kilku kategorii. W kategorii B znajdziesz 2 135 pytań w 67 zestawach. Możesz zmienić kategorię w dowolnej chwili. Gdy wrócisz, zobaczysz swoje dotychczasowe wyniki.
 
-Zacznij od nauki
+Nauka we własnym tempie
 • Rozwiązuj zestawy liczące do 32 pytań. W ramach jednej kategorii pytania nie powtarzają się między zestawami.
-• Ćwicz odpowiedzi TAK lub NIE oraz wybór jednej z trzech odpowiedzi.
-• Zaznacz pytania, do których chcesz wrócić. W osobnej powtórce znajdziesz te, przy których zdarzył Ci się błąd.
-• Po każdej odpowiedzi od razu zobaczysz, która opcja jest poprawna.
+• Po każdej odpowiedzi od razu sprawdzisz, czy była poprawna. Przy każdym zestawie zobaczysz ostatni wynik, a po kilku bezbłędnych próbach z rzędu także długość serii.
+• Zapisuj trudne pytania i kopiuj ich treść wraz z numerem i kategorią. W sekcji „Powtórka błędów” znajdziesz też błędy z przerwanych egzaminów.
 
-Sprawdź się na czas
-Egzamin próbny składa się z 20 pytań podstawowych i 12 specjalistycznych. Masz 25 minut, a do zaliczenia potrzeba 68 z 74 punktów. Włącz tryb ścisły, aby ćwiczyć z limitem czasu na każde pytanie i jednokrotnym odtwarzaniem filmu. W historii sprawdzisz wyniki poprzednich prób.
+Egzamin próbny
+Odpowiedz na 20 pytań podstawowych i 12 specjalistycznych. Na zdobycie wymaganych 68 z 74 punktów masz 25 minut. W ustawieniach możesz wydłużyć czas do 40 minut. W trybie egzaminacyjnym WORD film odtwarza się raz, a pasek pokazuje, ile czasu zostało. Po egzaminie sprawdź odpowiedzi i porównaj wyniki w historii.
 
-Ucz się w swoim języku
-W ustawieniach wybierzesz język polski, angielski, niemiecki lub ukraiński. Twoje postępy zostają na urządzeniu.
+Cztery języki
+Wybierz polski, angielski, niemiecki lub ukraiński dla pytań i interfejsu. Nazwy i opisy znaków są po polsku. Postępy zapisują się na Twoim urządzeniu.
 
-Źródło pytań i multimediów
-Ministerstwo Infrastruktury, katalog 07/2026, multimedia 10/2026, licencja CC BY 3.0 PL.
+Źródła
+Pytania i multimedia pochodzą z bazy Ministerstwa Infrastruktury (katalog 07/2026, multimedia 10/2026, licencja CC BY 3.0 PL).
 https://www.gov.pl/web/infrastruktura/prawo-jazdy
+
+Wzory i opisy znaków pochodzą z Dziennika Ustaw (2019 poz. 2310, 2021 poz. 433 i 2065, 2022 poz. 2372, 2026 poz. 133). Linki do dokumentów znajdziesz w sekcji „Ustawienia i źródło”.
 
 Zielony Listek jest niezależną aplikacją edukacyjną. Nie reprezentuje Ministerstwa Infrastruktury, rządu RP ani ośrodków WORD. Ministerstwo nie odpowiada za ponowne wykorzystanie materiałów.

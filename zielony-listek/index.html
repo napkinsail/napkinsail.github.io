@@ -3,17 +3,17 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Zielony Listek – Prawo jazdy offline | Nauka i egzaminy próbne</title>
-  <meta name="description" content="Ćwicz do egzaminu na prawo jazdy offline. Bez reklam. Bez zakładania konta. 3 518 pytań, zdjęcia, filmy i egzaminy próbne na czas w 12 kategoriach.">
+  <title>Zielony Listek – Prawo jazdy offline | Testy, znaki i egzaminy próbne</title>
+  <meta name="description" content="Prawo jazdy offline. 3 518 pytań w 12 kategoriach, 380 znaków i sygnałów drogowych oraz egzaminy próbne na czas. Bez reklam i bez konta.">
   <meta property="og:title" content="Zielony Listek – Prawo jazdy offline">
-  <meta property="og:description" content="Nauka i egzaminy próbne offline. Bez reklam. Bez zakładania konta.">
+  <meta property="og:description" content="3 518 pytań, 380 znaków i sygnałów oraz egzaminy próbne offline. Bez reklam i bez konta.">
   <link rel="icon" href="./assets/icon.png">
   <meta property="og:image" content="https://napkinsail.github.io/zielony-listek/assets/android/feature_graphic_1024x500.png">
   <style>
-    .gallery { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:12px; }
+    .gallery { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:12px; margin-bottom:12px; }
     .gallery img { display:block; width:100%; height:auto; border-radius:12px; }
     .gallery a:focus-visible { outline:3px solid var(--accent); }
-    @media(max-width:540px){.gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}}
+    @media(max-width:760px){.gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}}
 
     :root {
       --bg: #f8fafc;
@@ -71,18 +71,19 @@
     .road { position: absolute; bottom: 0; width: 100%; height: 68%; z-index: -1; }
     .brand { display:flex; align-items:center; gap:10px; font-size:21px; font-weight:700; color:#ceff94; }
     .brand img { border-radius: 12px; }
-    .hero h1 { font-size: clamp(36px, 6vw, 58px); letter-spacing: -.045em; line-height: 1.04; margin: 22px 0 16px; }
+    .hero h1 { overflow-wrap:anywhere; hyphens:auto; font-size: clamp(36px, 6vw, 58px); letter-spacing: -.045em; line-height: 1.04; margin: 22px 0 16px; }
     .hero p { margin: 0; font-size: 17px; color: #e4faeb; max-width: 42ch; }
     .benefits { display:flex; gap:8px; flex-wrap:wrap; margin: 20px 0 24px; }
     .benefits strong { color: #bc202a; background:white; border-radius:7px; padding: 4px 10px; font-size:15px; }
     .hero a { color:white; text-underline-offset:5px; font-weight:600; }
     .preview { width: 84%; max-width: 218px; justify-self:center; border-radius: 8% / 4%; box-shadow: 0 0 0 5px #0d211d, 0 0 0 6px #9db8a8, 0 15px 40px #002a2588; }
-    .modes { display:grid; grid-template-columns: 1fr 1fr; gap:14px; }
+    .modes { display:grid; grid-template-columns: 1fr 1fr; column-gap:14px; }
     .modes h2 { color:var(--accent-dark); }
     .modes .card p { font-size:15px; margin:0; }
     @media(max-width:720px) {
       .wrap { padding:18px 12px 40px; }
-      .topbar { margin-bottom:14px; }
+      .topbar { margin-bottom:14px; flex-wrap:wrap; }
+      .lang-btn { padding:7px 9px; }
       .hero { grid-template-columns: 1fr; text-align:center; gap:32px; padding:28px 14px; }
       .hero h1 { margin:16px 0 12px; font-size:clamp(32px,8vw,42px); }
       .hero p { margin:auto; font-size:16px; }
@@ -141,44 +142,59 @@
         <div class="brand"><img src="./assets/icon.png" width="44" height="44" alt="">Zielony Listek</div>
         <div data-lang="pl">
           <h1>Prawo jazdy offline</h1>
-          <p>Ćwicz w zestawach i rozwiązuj egzaminy próbne na czas. Wszystkie pytania, zdjęcia i filmy z 12 kategorii działają bez internetu.</p>
+          <p>Przećwicz pytania z 12 kategorii, sprawdź znaczenie znaku i rozwiąż egzamin próbny na czas. Zdjęcia i filmy też działają bez internetu.</p>
           <div class="benefits"><strong>Bez reklam</strong><strong>Bez zakładania konta</strong></div>
           <a href="#ekrany">Zobacz ekrany aplikacji ↓</a>
         </div>
         <div data-lang="en">
           <h1>Polish driving theory offline</h1>
-          <p>Work through practice sets and take timed mock exams. All questions, photos and videos for 12 licence categories work offline.</p>
+          <p>Practise questions across 12 licence categories, look up Polish road signs and take timed mock exams. Photos and videos work offline too.</p>
           <div class="benefits"><strong>No ads</strong><strong>No account required</strong></div>
           <a href="#ekrany">Explore the app ↓</a>
         </div>
         <div data-lang="de">
-          <h1>Polnische Führerscheintheorie offline</h1>
-          <p>Lerne mit Übungssets und löse Prüfungssimulationen auf Zeit. Alle Fragen, Fotos und Videos für 12 Führerscheinklassen funktionieren offline.</p>
+          <h1>Theorieprüfung in Polen offline</h1>
+          <p>Übe mit Fragen aus 12 Führerscheinklassen, schlage polnische Verkehrszeichen nach und simuliere die Prüfung mit Zeitlimit. Auch Fotos und Videos sind offline verfügbar.</p>
           <div class="benefits"><strong>Werbefrei</strong><strong>Ohne Konto</strong></div>
           <a href="#ekrany">App ansehen ↓</a>
         </div>
         <div data-lang="ua">
           <h1>Теорія водіння (PL) офлайн</h1>
-          <p>Тренуйтеся в наборах і складайте пробні іспити на час. Усі запитання, фото та відео для 12 категорій працюють без інтернету.</p>
+          <p>Тренуйтеся на запитаннях із 12 категорій, вивчайте польські дорожні знаки та складайте пробні іспити на час. Фото й відео також доступні офлайн.</p>
           <div class="benefits"><strong>Без реклами</strong><strong>Без акаунта</strong></div>
           <a href="#ekrany">Переглянути екрани ↓</a>
         </div>
       </div>
-      <img class="preview" src="./assets/egzamin.webp" alt="Egzamin próbny" width="780" style="height:auto">
+      <img class="preview" src="./assets/egzamin.webp" alt="Egzamin próbny z licznikiem czasu" width="856" height="1856" style="height:auto"
+          data-alt-en="Mock exam with a countdown"
+          data-alt-de="Prüfungssimulation mit Countdown"
+          data-alt-ua="Пробний іспит із таймером">
     </section>
 
     <div class="modes">
       <section class="card">
-        <div data-lang="pl"><h2>Nauka i ćwiczenia</h2><p>Po każdej odpowiedzi od razu poznasz wynik. Zapisuj trudne pytania i wracaj do błędów. W kategorii B czeka na Ciebie 67 zestawów.</p></div>
-        <div data-lang="en"><h2>Practice sets</h2><p>Get immediate feedback on each answer. Bookmark tricky questions and review your mistakes. Category B includes 67 sets.</p></div>
-        <div data-lang="de"><h2>Lernen &amp; Üben</h2><p>Erhalte sofortiges Feedback zu jeder Antwort. Speichere schwierige Fragen und wiederhole deine Fehler. Klasse B umfasst 67 Sets.</p></div>
-        <div data-lang="ua"><h2>Навчання та практика</h2><p>Після кожної відповіді ви одразу бачите результат. Зберігайте складні запитання та повторюйте помилки. У категорії B є 67 наборів.</p></div>
+        <div data-lang="pl"><h2>380 znaków i sygnałów</h2><p>Wybierz jedną z 13 kategorii lub użyj filtra „Zmiany 2026”. Dotknij znaku, aby przeczytać jego opis po polsku i skopiować go wraz z podstawą prawną.</p></div>
+        <div data-lang="en"><h2>380 road signs and signals</h2><p>Browse 13 categories or select “2026 updates” to see new and revised signs. Tap a sign to read its description in Polish and copy it with the legal reference.</p></div>
+        <div data-lang="de"><h2>380 Verkehrszeichen und Signale</h2><p>Wähle eine von 13 Kategorien oder „Änderungen 2026“. Tippe auf ein Zeichen, um die polnische Beschreibung zu lesen und sie mit der Rechtsgrundlage zu kopieren.</p></div>
+        <div data-lang="ua"><h2>380 дорожніх знаків і сигналів</h2><p>Виберіть одну з 13 категорій або фільтр «Зміни 2026». Натисніть на знак, щоб прочитати опис польською та скопіювати його разом із посиланням на відповідний пункт правил.</p></div>
       </section>
       <section class="card">
-        <div data-lang="pl"><h2>Egzamin próbny</h2><p>Rozwiąż 32 pytania w 25 minut. Do zaliczenia potrzebujesz 68 z 74 punktów. Po próbie sprawdź odpowiedzi i porównaj wyniki w historii.</p></div>
-        <div data-lang="en"><h2>Mock exams</h2><p>Answer 32 questions in 25 minutes. You need 68 out of 74 points to pass. Review your answers and compare results in your exam history.</p></div>
-        <div data-lang="de"><h2>Prüfungssimulation</h2><p>Beantworte 32 Fragen in 25 Minuten. Zum Bestehen brauchst du 68 von 74 Punkten. Prüfe danach deine Antworten und vergleiche Ergebnisse im Verlauf.</p></div>
-        <div data-lang="ua"><h2>Пробний іспит</h2><p>Дайте відповідь на 32 запитання за 25 хвилин. Для складання потрібно 68 із 74 балів. Перевіряйте відповіді та порівнюйте результати в історії.</p></div>
+        <div data-lang="pl"><h2>Egzamin próbny</h2><p>Rozwiąż 32 pytania w 25 minut lub wydłuż czas do 40 minut. Do zaliczenia potrzebujesz 68 z 74 punktów. W trybie egzaminacyjnym pasek pokazuje, ile czasu zostało na film lub odpowiedź.</p></div>
+        <div data-lang="en"><h2>Timed mock exams</h2><p>Answer 32 questions in 25 minutes, or extend the time to 40 minutes. You need 68 out of 74 points to pass. In exam mode, a bar shows how much time is left in the video or for your answer.</p></div>
+        <div data-lang="de"><h2>Prüfungssimulation</h2><p>Du hast 25 Minuten für 32 Fragen und kannst die Zeit auf 40 Minuten verlängern. Zum Bestehen brauchst du 68 von 74 Punkten. Im Prüfungsmodus zeigt ein Balken die Restzeit für das Video oder die Antwort.</p></div>
+        <div data-lang="ua"><h2>Пробний іспит</h2><p>Дайте відповідь на 32 запитання за 25 хвилин або подовжте час до 40 хвилин. Для складання потрібно 68 із 74 балів. У режимі іспиту індикатор показує, скільки часу залишилося до кінця відео або на відповідь.</p></div>
+      </section>
+      <section class="card">
+        <div data-lang="pl"><h2>Nauka w zestawach</h2><p>W kategorii B masz 2 135 pytań w 67 zestawach. Po każdej odpowiedzi od razu poznasz wynik. Na liście zestawów sprawdzisz wynik ostatniej próby i serię bezbłędnych podejść.</p></div>
+        <div data-lang="en"><h2>Practice sets</h2><p>Category B has 2,135 questions in 67 sets. Get feedback after each answer, then check your latest score for each set and see how many perfect scores you’ve earned in a row.</p></div>
+        <div data-lang="de"><h2>Übungssets</h2><p>Für Klasse B gibt es 2 135 Fragen in 67 Sets. Du bekommst nach jeder Antwort eine Rückmeldung. In der Übersicht siehst du dein letztes Ergebnis pro Set und wie oft du es hintereinander fehlerfrei gelöst hast.</p></div>
+        <div data-lang="ua"><h2>Навчальні набори</h2><p>У категорії B є 2 135 запитань у 67 наборах. Після кожної відповіді ви одразу бачите результат. У списку наборів можна перевірити останній бал і кількість безпомилкових спроб поспіль.</p></div>
+      </section>
+      <section class="card">
+        <div data-lang="pl"><h2>Powtórka błędów</h2><p>Przećwicz ponownie pytania, na które odpowiadasz błędnie w trakcie nauki lub egzaminu. Aplikacja zapamięta błędy nawet po przerwaniu egzaminu. Możesz też zapisać pytanie na później lub skopiować jego treść wraz z numerem i kategorią.</p></div>
+        <div data-lang="en"><h2>Review mistakes</h2><p>Revisit questions you got wrong in practice or on a mock exam, even if you left the exam early. Bookmark a question for later or copy the text with its number and licence category.</p></div>
+        <div data-lang="de"><h2>Fehler wiederholen</h2><p>Übe falsch beantwortete Fragen aus den Sets und aus Prüfungen, auch wenn du eine Prüfung abgebrochen hast. Speichere Fragen für später oder kopiere den Text mit Nummer und Führerscheinklasse.</p></div>
+        <div data-lang="ua"><h2>Робота над помилками</h2><p>Повертайтеся до помилок із навчальних наборів та іспитів, навіть якщо ви не закінчили іспит. Зберігайте запитання на потім або копіюйте текст разом із номером і категорією.</p></div>
       </section>
     </div>
 
@@ -188,12 +204,38 @@
       <h2 data-lang="de">App-Einblicke</h2>
       <h2 data-lang="ua">Екрани застосунку</h2>
       <div class="gallery">
-        <a href="./assets/01_start.png"><img width="1080" height="1920" loading="lazy" src="./assets/01_start.png" alt="Ekran główny"></a>
-        <a href="./assets/02_kategorie.png"><img width="1080" height="1920" loading="lazy" src="./assets/02_kategorie.png" alt="Wybór kategorii"></a>
-        <a href="./assets/03_zestawy.png"><img width="1080" height="1920" loading="lazy" src="./assets/03_zestawy.png" alt="Zestawy pytań"></a>
-        <a href="./assets/04_pytanie.png"><img width="1080" height="1920" loading="lazy" src="./assets/04_pytanie.png" alt="Egzamin próbny na czas"></a>
-        <a href="./assets/05_powtorka.png"><img width="1080" height="1920" loading="lazy" src="./assets/05_powtorka.png" alt="Powtórka zapisanego pytania"></a>
-        <a href="./assets/06_jezyki.png"><img width="1080" height="1920" loading="lazy" src="./assets/06_jezyki.png" alt="Wybór języka"></a>
+        <a href="./assets/01_start.png"><img width="540" height="960" loading="lazy" src="./assets/gallery/01_start.webp" alt="Ekran główny z postępem nauki"
+          data-alt-en="Home screen with study progress"
+          data-alt-de="Startbildschirm mit Lernfortschritt"
+          data-alt-ua="Головний екран із прогресом навчання"></a>
+        <a href="./assets/04_pytanie.png"><img width="540" height="960" loading="lazy" src="./assets/gallery/04_pytanie.webp" alt="Egzamin próbny z licznikiem czasu"
+          data-alt-en="Mock exam with a countdown"
+          data-alt-de="Prüfungssimulation mit Countdown"
+          data-alt-ua="Пробний іспит із таймером"></a>
+        <a href="./assets/07_znaki.png"><img width="540" height="960" loading="lazy" src="./assets/gallery/07_znaki.webp" alt="Przegląd znaków i sygnałów drogowych"
+          data-alt-en="Road signs and signals"
+          data-alt-de="Verkehrszeichen und Signale"
+          data-alt-ua="Дорожні знаки й сигнали"></a>
+        <a href="./assets/08_znaczenie.png"><img width="540" height="960" loading="lazy" src="./assets/gallery/08_znaczenie.webp" alt="Znak A-8 z opisem i podstawą prawną"
+          data-alt-en="Sign A-8 with its meaning and legal reference"
+          data-alt-de="Zeichen A-8 mit Bedeutung und Rechtsgrundlage"
+          data-alt-ua="Знак A-8 з описом і посиланням на правила"></a>
+        <a href="./assets/03_zestawy.png"><img width="540" height="960" loading="lazy" src="./assets/gallery/03_zestawy.webp" alt="Ostatnie wyniki i seria bezbłędnych prób"
+          data-alt-en="Latest scores and perfect streaks"
+          data-alt-de="Letzte Ergebnisse und fehlerfreie Serien"
+          data-alt-ua="Останні результати та серії без помилок"></a>
+        <a href="./assets/05_powtorka.png"><img width="540" height="960" loading="lazy" src="./assets/gallery/05_powtorka.webp" alt="Powtórka zapisanego pytania"
+          data-alt-en="Review a bookmarked question"
+          data-alt-de="Gespeicherte Frage wiederholen"
+          data-alt-ua="Повторення збереженого запитання"></a>
+        <a href="./assets/02_kategorie.png"><img width="540" height="960" loading="lazy" src="./assets/gallery/02_kategorie.webp" alt="Zmiana kategorii prawa jazdy"
+          data-alt-en="Switch licence categories"
+          data-alt-de="Führerscheinklasse wechseln"
+          data-alt-ua="Зміна категорії посвідчення водія"></a>
+        <a href="./assets/06_jezyki.png"><img width="540" height="960" loading="lazy" src="./assets/gallery/06_jezyki.webp" alt="Wybór języka pytań i aplikacji"
+          data-alt-en="Question and app language settings"
+          data-alt-de="Sprache der Fragen und der App"
+          data-alt-ua="Вибір мови запитань і застосунку"></a>
       </div>
       <p data-lang="pl"><a href="./assets/zielony_listek_features.gif">Obejrzyj pokaz ekranów (GIF)</a></p>
       <p data-lang="en"><a href="./assets/zielony_listek_features.gif">Watch the screen tour (GIF)</a></p>
@@ -207,16 +249,16 @@
         <h2>Najczęstsze pytania (FAQ)</h2>
 
         <h3>Jakie kategorie prawa jazdy są obsługiwane?</h3>
-        <p>Aplikacja zawiera pełną oficjalną bazę wszystkich 12 kategorii: <strong>B, B1, AM, A1, A2, A, C1, C, D1, D, T oraz PT</strong> (łącznie 3 518 pytań). Przy pierwszym uruchomieniu wybierasz swoją kategorię, a później możesz ją zmienić jednym kliknięciem na ekranie głównym lub w Ustawieniach.</p>
+        <p>Aplikacja zawiera pełną oficjalną bazę wszystkich 12 kategorii: <strong>B, B1, AM, A1, A2, A, C1, C, D1, D, T oraz PT</strong> (łącznie 3 518 pytań). Kategorię wybierasz przy pierwszym uruchomieniu. Później możesz ją zmienić na ekranie głównym lub w ustawieniach.</p>
 
         <h3>Czy aplikacja wymaga połączenia z internetem?</h3>
         <p>Nie. Wszystkie pytania oraz powiązane zdjęcia i filmy są spakowane bezpośrednio w aplikacji — działa ona w 100% offline, również w trybie samolotowym.</p>
 
         <h3>Jak oceniany jest egzamin próbny?</h3>
-        <p>Egzamin odwzorowuje zasady egzaminu państwowego WORD dla wybranej kategorii: 20 pytań z wiedzy podstawowej (10×3 pkt, 6×2 pkt, 4×1 pkt) oraz 12 pytań specjalistycznych (6×3 pkt, 4×2 pkt, 2×1 pkt), czas 25 minut, próg zdawalności 68 z 74 punktów.</p>
+        <p>Egzamin odwzorowuje zasady egzaminu państwowego WORD dla wybranej kategorii: 20 pytań z wiedzy podstawowej (10×3 pkt, 6×2 pkt, 4×1 pkt) oraz 12 pytań specjalistycznych (6×3 pkt, 4×2 pkt, 2×1 pkt), standardowy czas 25 minut, próg zdawalności 68 z 74 punktów.</p>
 
         <h3>Jak zmienić język, kategorię lub wyzerować postępy?</h3>
-        <p>Postęp nauki, zestawy i historia egzaminów są zapisywane osobno dla każdej kategorii. W zakładce <strong>Ustawienia i źródło</strong> możesz zmienić kategorię, język (PL, EN, DE, UA), tryb ścisły WORD oraz wyzerować postęp tylko dla wybranej kategorii lub dla wszystkich naraz.</p>
+        <p>Postęp nauki, zestawy i historia egzaminów są zapisywane osobno dla każdej kategorii. W zakładce <strong>Ustawienia i źródło</strong> możesz zmienić kategorię, język (PL, EN, DE, UA), tryb egzaminacyjny WORD oraz wyzerować postęp tylko dla wybranej kategorii lub dla wszystkich naraz.</p>
       </section>
 
       <section class="card">
@@ -231,6 +273,7 @@
           na licencji <strong>Creative Commons Uznanie Autorstwa 3.0 Polska (CC BY 3.0 PL)</strong>.
           Minister Infrastruktury nie ponosi odpowiedzialności za dalsze ponowne wykorzystywanie udostępnionych informacji.
         </p>
+        <p>Wzory i opisy znaków pochodzą z rozporządzeń opublikowanych w Dzienniku Ustaw. <a href="https://www.dziennikustaw.gov.pl/D2019000231001.pdf">Dz.U. 2019 poz. 2310</a> · <a href="https://www.dziennikustaw.gov.pl/D2021000043301.pdf">2021 poz. 433</a> · <a href="https://www.dziennikustaw.gov.pl/D2021000206501.pdf">2021 poz. 2065</a> · <a href="https://www.dziennikustaw.gov.pl/D2022000237201.pdf">2022 poz. 2372</a> · <a href="https://www.dziennikustaw.gov.pl/D2026000013301.pdf">2026 poz. 133</a></p>
       </section>
 
       <section class="card">
@@ -257,10 +300,10 @@
         <p>No. All official questions, photos, and driving video clips are bundled inside the app and work 100% offline, including in Airplane Mode.</p>
 
         <h3>How is the mock exam scored?</h3>
-        <p>It follows official Polish WORD exam rules for your selected category: 20 Basic questions (10×3 pt, 6×2 pt, 4×1 pt) + 12 Specialist questions (6×3 pt, 4×2 pt, 2×1 pt), 25-minute timer, passing threshold 68 out of 74 points.</p>
+        <p>It follows official Polish WORD exam rules for your selected category: 20 Basic questions (10×3 pt, 6×2 pt, 4×1 pt) + 12 Specialist questions (6×3 pt, 4×2 pt, 2×1 pt), 25 minutes by default, passing threshold 68 out of 74 points.</p>
 
         <h3>How do I switch languages or reset progress for a category?</h3>
-        <p>Progress, practice sets, bookmarks, and exam history are isolated per category. Open <strong>Settings &amp; Source</strong> to change category, switch between PL, EN, DE, and UA, toggle Strict WORD Mode, or reset progress for the active category (or all categories).</p>
+        <p>Progress, practice sets, bookmarks, and exam history are isolated per category. Open <strong>Settings &amp; Source</strong> to change category, switch between PL, EN, DE, and UA, toggle WORD exam mode, or reset progress for the active category (or all categories).</p>
       </section>
 
       <section class="card">
@@ -275,6 +318,7 @@
           under the <strong>Creative Commons Attribution 3.0 Poland (CC BY 3.0 PL)</strong> license.
           The Ministry bears no responsibility for further reuse.
         </p>
+        <p>Sign illustrations and Polish descriptions come from regulations published in Poland’s Journal of Laws. <a href="https://www.dziennikustaw.gov.pl/D2019000231001.pdf">Dz.U. 2019 poz. 2310</a> · <a href="https://www.dziennikustaw.gov.pl/D2021000043301.pdf">2021 poz. 433</a> · <a href="https://www.dziennikustaw.gov.pl/D2021000206501.pdf">2021 poz. 2065</a> · <a href="https://www.dziennikustaw.gov.pl/D2022000237201.pdf">2022 poz. 2372</a> · <a href="https://www.dziennikustaw.gov.pl/D2026000013301.pdf">2026 poz. 133</a></p>
       </section>
 
       <section class="card">
@@ -301,10 +345,10 @@
         <p>Nein. Alle offiziellen Fragen, Fotos und Fahrvideos sind direkt in der App enthalten und funktionieren zu 100 % offline — auch im Flugmodus.</p>
 
         <h3>Wie wird die Prüfungssimulation bewertet?</h3>
-        <p>Sie folgt den offiziellen WORD-Regeln für deine gewählte Klasse: 20 Grundfragen (10×3 Pkt., 6×2 Pkt., 4×1 Pkt.) + 12 Fachfragen (6×3 Pkt., 4×2 Pkt., 2×1 Pkt.), 25 Minuten Zeitlimit, bestanden ab 68 von 74 Punkten.</p>
+        <p>Sie folgt den offiziellen WORD-Regeln für deine gewählte Klasse: 20 Grundfragen (10×3 Pkt., 6×2 Pkt., 4×1 Pkt.) + 12 Fachfragen (6×3 Pkt., 4×2 Pkt., 2×1 Pkt.), regulär 25 Minuten Zeit, bestanden ab 68 von 74 Punkten.</p>
 
         <h3>Wie wechsle ich die Sprache oder setze den Fortschritt zurück?</h3>
-        <p>Fortschritt, Übungssets, Lesezeichen und Prüfungsverlauf werden getrennt je Klasse gespeichert. Unter <strong>Einstellungen &amp; Quelle</strong> kannst du die Klasse wechseln, zwischen PL, EN, DE und UA umschalten, den strikten WORD-Modus steuern oder den Fortschritt für die aktive Klasse (oder alle Klassen) zurücksetzen.</p>
+        <p>Fortschritt, Übungssets, Lesezeichen und Prüfungsverlauf werden getrennt je Klasse gespeichert. Unter <strong>Einstellungen &amp; Quelle</strong> kannst du die Klasse wechseln, zwischen PL, EN, DE und UA umschalten, den WORD-Prüfungsmodus umschalten oder den Fortschritt für die aktive Klasse (oder alle Klassen) zurücksetzen.</p>
       </section>
 
       <section class="card">
@@ -319,6 +363,7 @@
           unter der Lizenz <strong>Creative Commons Attribution 3.0 Poland (CC BY 3.0 PL)</strong>.
           Das Ministerium übernimmt keine Verantwortung für die weitere Weiterverwendung.
         </p>
+        <p>Die Abbildungen und polnischen Beschreibungen der Zeichen stammen aus Verordnungen im polnischen Gesetzblatt. <a href="https://www.dziennikustaw.gov.pl/D2019000231001.pdf">Dz.U. 2019 poz. 2310</a> · <a href="https://www.dziennikustaw.gov.pl/D2021000043301.pdf">2021 poz. 433</a> · <a href="https://www.dziennikustaw.gov.pl/D2021000206501.pdf">2021 poz. 2065</a> · <a href="https://www.dziennikustaw.gov.pl/D2022000237201.pdf">2022 poz. 2372</a> · <a href="https://www.dziennikustaw.gov.pl/D2026000013301.pdf">2026 poz. 133</a></p>
       </section>
 
       <section class="card">
@@ -345,10 +390,10 @@
         <p>Ні. Усі офіційні запитання, фото та відеофайли вбудовані безпосередньо в застосунок і працюють на 100% офлайн, зокрема в режимі польоту.</p>
 
         <h3>Як оцінюється пробний іспит?</h3>
-        <p>Іспит відтворює правила державного іспиту WORD для обраної категорії: 20 базових запитань (10×3 бал., 6×2 бал., 4×1 бал.) + 12 спеціалізованих (6×3 бал., 4×2 бал., 2×1 бал.), час 25 хвилин, прохідний бал 68 із 74.</p>
+        <p>Іспит відтворює правила державного іспиту WORD для обраної категорії: 20 базових запитань (10×3 бал., 6×2 бал., 4×1 бал.) + 12 спеціалізованих (6×3 бал., 4×2 бал., 2×1 бал.), стандартний час 25 хвилин, прохідний бал 68 із 74.</p>
 
         <h3>Як змінити мову, категорію або скинути прогрес?</h3>
-        <p>Прогрес навчання, набори, закладки та історія іспитів зберігаються окремо для кожної категорії. У розділі <strong>Налаштування та джерело</strong> можна змінити категорію, мову (PL, EN, DE, UA), суворий режим WORD або скинути прогрес для вибраної категорії чи для всіх одразу.</p>
+        <p>Прогрес навчання, набори, закладки та історія іспитів зберігаються окремо для кожної категорії. У розділі <strong>Налаштування та джерело</strong> можна змінити категорію, мову (PL, EN, DE, UA), режим іспиту WORD або скинути прогрес для вибраної категорії чи для всіх одразу.</p>
       </section>
 
       <section class="card">
@@ -363,6 +408,7 @@
           за ліцензією <strong>Creative Commons Attribution 3.0 Poland (CC BY 3.0 PL)</strong>.
           Міністерство не несе відповідальності за подальше повторне використання інформації.
         </p>
+        <p>Зображення та описи знаків узято з постанов, опублікованих у польському віснику законів Dziennik Ustaw. <a href="https://www.dziennikustaw.gov.pl/D2019000231001.pdf">Dz.U. 2019 poz. 2310</a> · <a href="https://www.dziennikustaw.gov.pl/D2021000043301.pdf">2021 poz. 433</a> · <a href="https://www.dziennikustaw.gov.pl/D2021000206501.pdf">2021 poz. 2065</a> · <a href="https://www.dziennikustaw.gov.pl/D2022000237201.pdf">2022 poz. 2372</a> · <a href="https://www.dziennikustaw.gov.pl/D2026000013301.pdf">2026 poz. 133</a></p>
       </section>
 
       <section class="card">
@@ -383,14 +429,9 @@
       const supported = ["pl", "en", "de", "ua"];
       const next = supported.includes(l) ? l : "pl";
       document.documentElement.lang = next === "ua" ? "uk" : next;
-      const alts = {
-        en: ['Timed mock exam', 'Home screen', 'Licence categories', 'Practice sets', 'Timed mock exam', 'Review a bookmarked question', 'Language settings'],
-        de: ['Prüfungssimulation', 'Startbildschirm', 'Führerscheinklassen', 'Übungssets', 'Prüfungssimulation', 'Gespeicherte Frage wiederholen', 'Spracheinstellungen'],
-        ua: ['Пробний іспит', 'Головний екран', 'Категорії прав', 'Набори запитань', 'Пробний іспит', 'Повторення збереженого запитання', 'Налаштування мови']
-      };
-      document.querySelectorAll('.preview, .gallery img').forEach((img, i) => {
-        img.dataset.pl ||= img.alt;
-        img.alt = (alts[next] && alts[next][i]) || img.dataset.pl;
+      document.querySelectorAll('.preview, .gallery img').forEach(img => {
+        img.dataset.altPl ||= img.alt;
+        img.alt = img.getAttribute("data-alt-" + next) || img.dataset.altPl;
       });
       document.body.className = "lang-" + next;
       supported.forEach(function (code) {
