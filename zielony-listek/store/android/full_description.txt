@@ -5,8 +5,12 @@ Wersja danych: 16.10.2026
 3 518 pytań w 12 kategoriach
 Wybierz A, A1, A2, AM, B, B1, C, C1, D, D1, T lub PT. Niektóre pytania należą do kilku kategorii. W kategorii B znajdziesz 2 135 pytań w 67 zestawach. Możesz zmienić kategorię w dowolnej chwili. Gdy wrócisz, zobaczysz swoje dotychczasowe wyniki.
 
-Nauka we własnym tempie
-• Rozwiązuj zestawy liczące do 32 pytań. W ramach jednej kategorii pytania nie powtarzają się między zestawami.
+Trzy sposoby nauki
+• Zestawy – rozwiązuj do 32 pytań naraz. W obrębie jednej kategorii pytania nie powtarzają się między zestawami.
+• Tematy – wybierz zagadnienie, które chcesz przećwiczyć, np. pierwszeństwo na skrzyżowaniach, wyprzedzanie lub pierwszą pomoc.
+• Daty – wybierz miesiąc, w którym pytania dodano lub zaktualizowano w materiałach na gov.pl. Najnowsze pytania znajdziesz na początku listy.
+
+Postępy i powtórki
 • Po każdej odpowiedzi od razu sprawdzisz, czy była poprawna. Przy każdym zestawie zobaczysz ostatni wynik, a po kilku bezbłędnych próbach z rzędu także długość serii.
 • Zapisuj trudne pytania i kopiuj ich treść wraz z numerem i kategorią. W sekcji „Powtórka błędów” znajdziesz też błędy z przerwanych egzaminów.
 
